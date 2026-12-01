@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Defence Asset AI Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                <svg viewBox="0 0 64 64" fill="none"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <path d="M32 5 L53 13 V29
+                             C53 43 44 53 32 59
+                             C20 53 11 43 11 29 V13 Z"
+                          stroke="#67e8f9" stroke-width="3"
+                          stroke-linejoin="round"/>
+
+                    <circle cx="32" cy="29" r="12"
+                            stroke="#38bdf8" stroke-width="2"/>
+
+                    <path d="M32 17 V29 L42 23"
+                          stroke="#67e8f9" stroke-width="2.5"
+                          stroke-linecap="round"/>
+
+                    <circle cx="32" cy="29" r="3"
+                            fill="#67e8f9"/>
+                </svg>
+            </div>
+
+            <div>
+                <h2>DEFENCE AI</h2>
+                <span>Asset Intelligence</span>
+            </div>
+
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav>
+            <a href="#overview" class="nav-link active">
+                ▦ &nbsp; Overview
+            </a>
+
+            <a href="#prediction" class="nav-link">
+                ◈ &nbsp; Readiness Prediction
+            </a>
+
+            <a href="#assistant" class="nav-link">
+                ✧ &nbsp; AI Assistant
+            </a>
+
+            <a href="#maintenance" class="nav-link">
+                ⚙ &nbsp; Maintenance
+            </a>
+
+            <a href="#inventory" class="nav-link">
+                ▤ &nbsp; Inventory
+            </a>
+
+            <a href="#incidents" class="nav-link">
+                <span>⚠</span>
+                Incident Management
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="status-dot"></div>
+            <span>System Online</span>
+        </div>
+
+        <button id="logout-button" class="logout-button">
+            ↪ Logout
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <div>
+                <p class="eyebrow">DEFENCE ASSET MANAGEMENT</p>
+                <h1>Dashboard Overview</h1>
+            </div>
+
+            <div class="topbar-right">
+
+                <span class="live-status">● LIVE SYSTEM</span>
+
+                <span id="user-display-name" class="user-display-name">
+                    Administrator
+                </span>
+
+                <div class="profile" id="user-profile">
+                    DA
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- OVERVIEW SECTION -->
+        <section id="overview">
+
+            <div class="welcome">
+
+                <div>
+                    <p class="eyebrow">
+                        ASSET INTELLIGENCE PLATFORM
+                    </p>
+
+                    <h2>Welcome to Defence Asset AI</h2>
+
+                    <p>
+                        Monitor equipment readiness and explore AI-powered insights.
+                    </p>
+                </div>
+
+                <div class="welcome-symbol">⬡</div>
+
+            </div>
+
+
+            <!-- SYSTEM OVERVIEW -->
+            <div class="section-heading">
+
+                <div>
+                    <h2>System Overview</h2>
+                    <p>Your platform at a glance</p>
+                </div>
+
+            </div>
+
+
+            <!-- LIVE DASHBOARD STATISTICS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>Total Equipment</span>
+                    <h2 id="total-equipment">Loading...</h2>
+                    <small>Equipment records</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Ready Equipment</span>
+                    <h2 id="ready-equipment" class="online-text">
+                        Loading...
+                    </h2>
+                    <small>Ready status</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Needs Maintenance</span>
+                    <h2 id="maintenance-equipment">
+                        Loading...
+                    </h2>
+                    <small>Maintenance required</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Unavailable</span>
+                    <h2 id="unavailable-equipment">
+                        Loading...
+                    </h2>
+                    <small>Unavailable status</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Maintenance Records</span>
+                    <h2 id="total-maintenance">
+                        Loading...
+                    </h2>
+                    <small>Total records</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Inventory Records</span>
+                    <h2 id="total-inventory">
+                        Loading...
+                    </h2>
+                    <small>Spare part records</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Available Parts</span>
+                    <h2 id="available-parts">
+                        Loading...
+                    </h2>
+                    <small>Total available quantity</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- READINESS PREDICTION -->
+        <section id="prediction" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Equipment Readiness Prediction</h2>
+                    <p>
+                        Enter equipment details to predict its readiness status.
+                    </p>
+                </div>
+            </div>
+
+            <div class="panel">
+
+                <form id="prediction-form">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label>Equipment Type</label>
+                            <input name="equipment_type"
+                                   type="text"
+                                   placeholder="Example: Radar"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Equipment Age (Years)</label>
+                            <input name="age_years"
+                                   type="number"
+                                   min="0"
+                                   step="any"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Operating Hours</label>
+                            <input name="operating_hours"
+                                   type="number"
+                                   min="0"
+                                   step="any"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Temperature (°C)</label>
+                            <input name="temperature_c"
+                                   type="number"
+                                   step="any"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Maintenance Count</label>
+                            <input name="maintenance_count"
+                                   type="number"
+                                   min="0"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Days Since Maintenance</label>
+                            <input name="days_since_maintenance"
+                                   type="number"
+                                   min="0"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Failure Count</label>
+                            <input name="failure_count"
+                                   type="number"
+                                   min="0"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Inspection Score (0–100)</label>
+                            <input name="inspection_score"
+                                   type="number"
+                                   min="0"
+                                   max="100"
+                                   step="any"
+                                   required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="primary-button">
+                        Predict Readiness →
+                    </button>
+
+                </form>
+
+                <div id="prediction-result"
+                     class="result-box hidden"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI KNOWLEDGE ASSISTANT -->
+        <section id="assistant" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>AI Knowledge Assistant</h2>
+                    <p>
+                        Ask questions using the approved knowledge documents.
+                    </p>
+                </div>
+            </div>
+
+            <div class="panel">
+
+                <form id="assistant-form">
+
+                    <div class="assistant-input">
+
+                        <input type="text"
+                               name="question"
+                               placeholder="Ask about maintenance, overheating, battery failure..."
+                               required>
+
+                        <button type="submit" class="primary-button">
+                            Ask AI →
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <div id="assistant-result"
+                     class="result-box hidden"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAINTENANCE MANAGEMENT -->
+        <section id="maintenance" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Maintenance Management</h2>
+                    <p>
+                        Track equipment maintenance records and activities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="panel">
+
+                <div class="maintenance-summary">
+                    <div>
+                        <h3>Total Maintenance Records</h3>
+                        <p>Maintenance database overview</p>
+                    </div>
+
+                    <h2 id="maintenance-total">Loading...</h2>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table class="maintenance-table">
+
+                        <thead>
+                            <tr>
+                                <th>Maintenance ID</th>
+                                <th>Asset ID</th>
+                                <th>Type</th>
+                                <th>Date</th>
+                                <th>Cost Units</th>
+                                <th>Duration (Hours)</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="maintenance-table-body">
+                            <tr>
+                                <td colspan="6">
+                                    Loading maintenance records...
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INVENTORY MANAGEMENT -->
+        <section id="inventory" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Inventory Management</h2>
+                    <p>
+                        Track spare parts and inventory availability.
+                    </p>
+                </div>
+            </div>
+
+            <div class="panel">
+
+                <div class="maintenance-summary">
+                    <div>
+                        <h3>Total Inventory Records</h3>
+                        <p>Inventory database overview</p>
+                    </div>
+
+                    <h2 id="inventory-total">Loading...</h2>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table class="maintenance-table">
+
+                        <thead>
+                            <tr>
+                                <th>Part ID</th>
+                                <th>Asset ID</th>
+                                <th>Part Name</th>
+                                <th>Quantity</th>
+                                <th>Unit Cost</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="inventory-table-body">
+                            <tr>
+                                <td colspan="5">
+                                    Loading inventory records...
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INCIDENT MANAGEMENT -->
+        <section id="incidents" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Incident Management</h2>
+                    <p>
+                        Monitor and track equipment incidents.
+                    </p>
+                </div>
+            </div>
+
+            <div class="panel">
+
+                <div class="maintenance-summary">
+                    <div>
+                        <h3>Total Incident Records</h3>
+                        <p>Incident database overview</p>
+                    </div>
+
+                    <h2 id="incident-total">Loading...</h2>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table class="maintenance-table">
+
+                        <thead>
+                            <tr>
+                                <th>Incident ID</th>
+                                <th>Asset ID</th>
+                                <th>Category</th>
+                                <th>Severity</th>
+                                <th>Resolved</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="incident-table-body">
+                            <tr>
+                                <td colspan="5">
+                                    Loading incident records...
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            Defence Asset AI Platform · Educational Prototype · Synthetic Data
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js?v=3"></script>
+
+</body>
+</html>

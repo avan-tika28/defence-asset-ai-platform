@@ -1,0 +1,11 @@
+Chart 1: Shows the distribution of equipment categories. It helps identify which categories have more records.
+
+Chart 2: Shows how equipment is distributed across readiness statuses. It helps understand overall synthetic readiness.
+
+Chart 3: Shows equipment age distribution and helps identify the most common age ranges.
+
+Chart 4: Compares operating hours and inspection scores. It helps explore possible relationships with readiness.
+
+Chart 5: Shows the distribution of operating temperatures and helps identify common temperature ranges.
+
+Chart 6: Displays correlations between numerical features. Correlation does not prove causation.

@@ -1,0 +1,17 @@
+
+Equipment Maintenance Guide
+
+1. Routine Maintenance
+Equipment should undergo regular inspection to identify wear and damage.
+
+2. Engine Overheating
+If an engine overheats, stop operation and arrange a technical inspection.
+
+3. Battery Failure
+Inspect battery connections and check battery health when electrical problems occur.
+
+4. Radar System
+Radar systems should be inspected regularly to ensure proper operation.
+
+5. Maintenance Records
+Every maintenance activity should be recorded with its date, equipment ID, issue, and repair status.

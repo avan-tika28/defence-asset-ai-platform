@@ -1,0 +1,209 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.brand-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 14px;
+    display: grid;
+    place-items: center;
+    background: #0e7490;
+    border-radius: 14px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    letter-spacing: 3px;
+    font-size: 21px;
+}
+
+.brand p {
+    color: #38bdf8;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+.login-card {
+    background: #102238;
+    border: 1px solid #263d55;
+    border-radius: 15px;
+    padding: 32px;
+}
+
+.login-card h1 {
+    font-size: 25px;
+    margin-bottom: 9px;
+}
+
+.login-card > p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+label {
+    display: block;
+    margin: 17px 0 9px;
+    font-size: 13px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #344b63;
+    background: #071426;
+    color: white;
+    border-radius: 7px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #38bdf8;
+}
+
+.password-box {
+    display: flex;
+    gap: 8px;
+}
+
+.password-box button {
+    padding: 0 10px;
+    background: #263d55;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.login-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 23px;
+    background: #0891b2;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: #0e7490;
+}
+
+#login-error {
+    color: #f87171;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.login-footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 11px;
+    margin-top: 25px;
+}
+/* Sign in and create account links */
+
+.signup-link {
+    text-align: center;
+    margin-top: 22px;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.signup-link a {
+    color: #38bdf8;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 4px;
+    transition: color 0.2s ease;
+}
+
+.signup-link a:hover {
+    color: #67e8f9;
+    text-decoration: underline;
+}
+
+/* Registration feedback */
+#signup-message {
+    color: #f87171;
+    font-size: 13px;
+    margin-top: 12px;
+}
+.brand-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 14px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #0e7490, #102238);
+    border: 1px solid #38bdf8;
+    border-radius: 15px;
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.15);
+}
+
+.brand-icon svg {
+    width: 39px;
+    height: 39px;
+}
+
+/* PROFESSIONAL DEFENCE TECHNOLOGY BACKGROUND */
+
+body {
+    background:
+        radial-gradient(circle at 15% 20%, rgba(14, 116, 144, 0.18), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(30, 64, 175, 0.15), transparent 35%),
+        linear-gradient(135deg, #020817 0%, #071629 50%, #0b1d32 100%);
+    background-attachment: fixed;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Subtle technology grid */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+    background-size: 45px 45px;
+    mask-image: linear-gradient(to bottom, black, transparent 90%);
+    z-index: 0;
+}
+
+/* Keep login content above background */
+.login-container,
+.signup-container {
+    position: relative;
+    z-index: 1;
+}

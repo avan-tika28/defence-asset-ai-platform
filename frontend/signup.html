@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Defence AI</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="brand">
+            <div class="brand-icon">
+    <svg viewBox="0 0 64 64" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 5 L53 13 V29
+                 C53 43 44 53 32 59
+                 C20 53 11 43 11 29 V13 Z"
+              stroke="#67e8f9" stroke-width="3"
+              stroke-linejoin="round"/>
+        <circle cx="32" cy="29" r="12"
+                stroke="#38bdf8" stroke-width="2"/>
+        <path d="M32 17 V29 L42 23"
+              stroke="#67e8f9" stroke-width="2.5"
+              stroke-linecap="round"/>
+        <circle cx="32" cy="29" r="3" fill="#67e8f9"/>
+    </svg>
+</div>
+            <h2>DEFENCE AI</h2>
+            <p>ASSET INTELLIGENCE PLATFORM</p>
+        </div>
+
+        <div class="login-card">
+            <h1>Create Account</h1>
+            <p>Join the Defence Asset AI Platform</p>
+
+            <form id="signup-form">
+                <label>Full Name</label>
+                <input id="full-name" type="text"
+                       placeholder="Enter your full name" required>
+
+                <label>Username</label>
+                <input id="new-username" type="text"
+                       placeholder="Choose a username" required>
+
+                <label>Email Address</label>
+                <input id="email" type="email"
+                       placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input id="new-password" type="password"
+                       placeholder="Create a password" minlength="8" required>
+
+                <label>Confirm Password</label>
+                <input id="confirm-password" type="password"
+                       placeholder="Confirm your password" minlength="8" required>
+
+                <p id="signup-message"></p>
+
+                <button class="login-button" type="submit">
+                    Create Account →
+                </button>
+            </form>
+
+            <p class="signup-link">
+                Already have an account?
+                <a href="login.html">Sign In</a>
+            </p>
+
+            <div class="login-footer">
+                Educational Prototype · Account Registration Demo
+            </div>
+        </div>
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>

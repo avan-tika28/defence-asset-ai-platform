@@ -1,0 +1,27 @@
+{
+    "equipment.csv": {
+        "row_count": 1200,
+        "null_values": 0,
+        "duplicate_rows": 0,
+        "invalid_asset_links": 0,
+        "invalid_ranges": 0
+    },
+    "maintenance.csv": {
+        "row_count": 2392,
+        "null_values": 0,
+        "duplicate_rows": 0,
+        "invalid_asset_links": 0
+    },
+    "inventory.csv": {
+        "row_count": 2349,
+        "null_values": 0,
+        "duplicate_rows": 0,
+        "invalid_asset_links": 0
+    },
+    "incidents.csv": {
+        "row_count": 750,
+        "null_values": 0,
+        "duplicate_rows": 0,
+        "invalid_asset_links": 0
+    }
+}

@@ -1,0 +1,1201 @@
+asset_id,equipment_type,age_years,operating_hours,temperature_c,maintenance_count,days_since_maintenance,failure_count,inspection_score,readiness_status
+AST0001,Power System,14,4083,34.78,13,123,3,97,Ready
+AST0002,Support Equipment,2,1878,80.44,3,387,4,81,Ready
+AST0003,Communication Unit,11,8002,48.09,14,339,0,66,Ready
+AST0004,Support Equipment,1,5210,40.48,13,348,6,37,Needs_Maintenance
+AST0005,Support Equipment,19,5289,30.66,8,29,7,73,Needs_Maintenance
+AST0006,Transport Vehicle,4,12187,38.63,4,35,0,34,Ready
+AST0007,Communication Unit,19,7478,21.54,7,518,7,98,Needs_Maintenance
+AST0008,Communication Unit,11,1224,60.83,8,396,4,60,Needs_Maintenance
+AST0009,Communication Unit,8,797,78.96,9,623,7,74,Unavailable
+AST0010,Support Equipment,11,2279,58.43,4,294,2,38,Ready
+AST0011,Power System,4,9696,35.35,5,589,1,61,Ready
+AST0012,Communication Unit,17,5351,22.36,0,349,2,62,Ready
+AST0013,Support Equipment,7,9335,35.02,10,147,0,96,Ready
+AST0014,Transport Vehicle,8,2029,49.13,15,67,6,59,Ready
+AST0015,Power System,3,14971,73.17,11,520,5,58,Needs_Maintenance
+AST0016,Transport Vehicle,2,1113,33.15,14,122,6,32,Ready
+AST0017,Power System,15,326,70.39,6,340,4,86,Ready
+AST0018,Support Equipment,5,7421,80.69,3,175,4,59,Ready
+AST0019,Generator,1,1928,51.78,10,691,2,38,Ready
+AST0020,Power System,4,8009,77.5,1,597,5,55,Needs_Maintenance
+AST0021,Transport Vehicle,15,5688,58.83,4,451,2,31,Needs_Maintenance
+AST0022,Support Equipment,20,13209,64.6,11,557,1,91,Needs_Maintenance
+AST0023,Power System,19,2123,56.84,2,136,3,32,Needs_Maintenance
+AST0024,Generator,3,5066,52.42,5,16,5,75,Ready
+AST0025,Generator,20,10744,36.43,7,333,3,97,Ready
+AST0026,Communication Unit,11,14637,41.22,6,195,6,54,Needs_Maintenance
+AST0027,Communication Unit,17,10377,40.3,15,496,1,80,Ready
+AST0028,Transport Vehicle,13,5991,59.43,2,9,7,42,Needs_Maintenance
+AST0029,Power System,11,12575,28.4,7,334,7,73,Needs_Maintenance
+AST0030,Power System,2,1180,84.18,1,333,3,64,Ready
+AST0031,Communication Unit,9,5136,70.45,9,327,0,84,Ready
+AST0032,Power System,2,10612,48.1,8,15,6,38,Needs_Maintenance
+AST0033,Power System,9,11482,31.1,3,614,3,31,Needs_Maintenance
+AST0034,Generator,9,10922,81.74,0,226,1,90,Ready
+AST0035,Communication Unit,8,2663,77.66,7,425,3,70,Ready
+AST0036,Support Equipment,17,3392,70.52,6,408,4,73,Needs_Maintenance
+AST0037,Communication Unit,1,12913,39.01,10,113,2,93,Ready
+AST0038,Support Equipment,11,3686,48.17,12,428,0,60,Ready
+AST0039,Generator,8,4531,27.19,15,1,4,76,Ready
+AST0040,Transport Vehicle,10,6941,33.23,4,266,4,31,Needs_Maintenance
+AST0041,Power System,7,13466,74.81,9,491,1,98,Ready
+AST0042,Generator,3,6743,70.05,12,208,2,87,Ready
+AST0043,Power System,3,11239,61.54,4,622,2,73,Ready
+AST0044,Transport Vehicle,18,4059,82.7,6,712,5,85,Unavailable
+AST0045,Transport Vehicle,5,11105,60.83,4,369,6,72,Needs_Maintenance
+AST0046,Generator,12,10875,52.69,7,306,0,63,Ready
+AST0047,Transport Vehicle,12,261,43.83,10,12,6,59,Ready
+AST0048,Support Equipment,19,693,85.83,12,345,1,100,Ready
+AST0049,Transport Vehicle,6,14326,25.79,5,465,0,99,Ready
+AST0050,Power System,2,14594,85.16,12,700,5,84,Needs_Maintenance
+AST0051,Power System,12,11551,77.87,4,666,3,96,Needs_Maintenance
+AST0052,Power System,19,12447,29.1,8,494,4,42,Unavailable
+AST0053,Power System,5,11254,59.55,10,368,0,32,Ready
+AST0054,Support Equipment,12,12180,80.66,15,420,6,55,Unavailable
+AST0055,Communication Unit,17,3490,60.03,1,171,4,86,Ready
+AST0056,Generator,17,6097,83.5,0,134,1,53,Ready
+AST0057,Power System,10,6454,86.01,7,427,6,82,Needs_Maintenance
+AST0058,Transport Vehicle,17,12793,49.57,11,25,3,99,Ready
+AST0059,Power System,15,763,46.41,2,530,1,72,Ready
+AST0060,Transport Vehicle,12,9424,85.54,13,190,7,89,Needs_Maintenance
+AST0061,Transport Vehicle,16,13487,67.26,10,141,3,87,Ready
+AST0062,Power System,19,641,28.12,11,555,3,78,Ready
+AST0063,Support Equipment,8,5533,22.96,11,658,4,71,Needs_Maintenance
+AST0064,Transport Vehicle,17,5193,59.52,11,315,1,95,Ready
+AST0065,Transport Vehicle,5,13528,85.11,6,444,1,40,Needs_Maintenance
+AST0066,Power System,16,11266,79.1,9,319,0,47,Needs_Maintenance
+AST0067,Transport Vehicle,6,967,67.31,12,441,6,81,Needs_Maintenance
+AST0068,Transport Vehicle,8,10358,29.74,10,92,7,75,Needs_Maintenance
+AST0069,Power System,18,8723,37.8,7,179,1,73,Ready
+AST0070,Power System,12,13127,81.29,14,56,0,51,Ready
+AST0071,Generator,15,5569,32.8,15,155,7,82,Needs_Maintenance
+AST0072,Support Equipment,9,12570,39.49,12,672,2,88,Ready
+AST0073,Support Equipment,13,6356,29.07,12,111,2,59,Ready
+AST0074,Transport Vehicle,15,9498,67.33,5,137,7,37,Unavailable
+AST0075,Support Equipment,10,10820,86.08,11,232,2,86,Ready
+AST0076,Transport Vehicle,16,1269,38.83,9,468,5,49,Needs_Maintenance
+AST0077,Generator,7,930,53.28,13,481,1,54,Ready
+AST0078,Power System,17,1751,64.4,8,68,5,48,Needs_Maintenance
+AST0079,Power System,7,1236,89.96,6,249,6,34,Needs_Maintenance
+AST0080,Power System,14,2910,27.34,14,323,1,56,Ready
+AST0081,Support Equipment,15,8767,54.9,9,518,0,69,Ready
+AST0082,Generator,7,11102,46.96,4,432,5,55,Needs_Maintenance
+AST0083,Support Equipment,9,9618,80.61,7,487,5,56,Unavailable
+AST0084,Support Equipment,19,13358,53.32,14,606,6,91,Unavailable
+AST0085,Generator,16,1119,27.77,1,429,5,79,Needs_Maintenance
+AST0086,Generator,8,5337,64.41,6,269,3,71,Ready
+AST0087,Generator,18,10128,73.95,14,709,0,58,Needs_Maintenance
+AST0088,Generator,18,12548,20.2,3,537,2,68,Needs_Maintenance
+AST0089,Power System,20,10740,80.13,8,148,0,89,Ready
+AST0090,Communication Unit,7,12585,33.02,11,118,3,70,Ready
+AST0091,Communication Unit,3,1383,58.64,0,367,6,62,Needs_Maintenance
+AST0092,Generator,18,759,49.11,6,66,6,45,Needs_Maintenance
+AST0093,Communication Unit,10,14163,70.38,5,370,1,52,Needs_Maintenance
+AST0094,Communication Unit,7,13458,45.98,7,175,0,36,Ready
+AST0095,Generator,17,2110,80.88,4,588,7,55,Unavailable
+AST0096,Communication Unit,14,8690,71.13,14,495,7,41,Unavailable
+AST0097,Support Equipment,3,1833,65.34,0,114,6,34,Needs_Maintenance
+AST0098,Transport Vehicle,12,13970,75.74,0,111,5,98,Needs_Maintenance
+AST0099,Transport Vehicle,13,2225,72.78,8,439,6,78,Needs_Maintenance
+AST0100,Generator,2,2271,22.52,14,715,6,55,Needs_Maintenance
+AST0101,Power System,3,8366,47.63,9,147,6,34,Needs_Maintenance
+AST0102,Generator,5,14572,85.16,5,35,6,51,Needs_Maintenance
+AST0103,Power System,11,12989,28.8,9,309,7,42,Unavailable
+AST0104,Transport Vehicle,8,3571,71.6,4,538,7,57,Unavailable
+AST0105,Generator,12,9128,88.22,14,14,2,62,Ready
+AST0106,Support Equipment,7,5724,23.65,0,374,2,52,Ready
+AST0107,Communication Unit,15,8791,67.75,5,557,1,47,Needs_Maintenance
+AST0108,Power System,17,13984,52.77,5,428,6,59,Unavailable
+AST0109,Communication Unit,4,8429,60.54,2,728,7,55,Unavailable
+AST0110,Communication Unit,13,2197,25.97,12,233,0,45,Ready
+AST0111,Generator,18,14182,23.01,15,705,3,68,Needs_Maintenance
+AST0112,Communication Unit,1,5168,66.68,7,563,1,62,Ready
+AST0113,Support Equipment,16,14030,77.63,13,726,7,55,Unavailable
+AST0114,Communication Unit,13,11988,74.74,14,663,0,77,Ready
+AST0115,Generator,10,10177,58.07,0,440,6,94,Needs_Maintenance
+AST0116,Support Equipment,12,6497,26.99,0,502,4,67,Needs_Maintenance
+AST0117,Transport Vehicle,2,14416,68.16,5,275,6,31,Unavailable
+AST0118,Communication Unit,3,2857,36.93,9,76,2,35,Ready
+AST0119,Generator,10,4020,83.77,12,439,3,75,Ready
+AST0120,Transport Vehicle,2,8286,78.68,0,699,7,79,Unavailable
+AST0121,Transport Vehicle,13,2000,69.66,5,289,7,67,Needs_Maintenance
+AST0122,Power System,13,2710,86.42,0,540,5,47,Unavailable
+AST0123,Support Equipment,18,7000,22.2,15,692,3,56,Needs_Maintenance
+AST0124,Communication Unit,3,12278,71.53,13,253,5,70,Needs_Maintenance
+AST0125,Generator,7,1549,43.12,12,126,3,46,Ready
+AST0126,Power System,14,8838,83.42,5,177,2,91,Ready
+AST0127,Support Equipment,20,5117,38.67,2,37,5,58,Needs_Maintenance
+AST0128,Power System,17,12968,70.74,13,410,0,87,Ready
+AST0129,Support Equipment,12,13760,81.44,13,611,5,99,Needs_Maintenance
+AST0130,Support Equipment,16,8099,22.92,14,610,1,51,Needs_Maintenance
+AST0131,Communication Unit,12,6152,47.84,7,127,0,35,Ready
+AST0132,Support Equipment,15,10295,73.36,12,483,1,55,Needs_Maintenance
+AST0133,Power System,10,2196,51.84,14,168,6,68,Needs_Maintenance
+AST0134,Support Equipment,7,8995,38.71,5,592,3,41,Needs_Maintenance
+AST0135,Communication Unit,20,6504,35.39,12,294,0,43,Ready
+AST0136,Communication Unit,5,10695,29.21,10,638,3,51,Needs_Maintenance
+AST0137,Power System,1,9917,80.0,12,343,6,80,Needs_Maintenance
+AST0138,Transport Vehicle,17,3431,60.27,0,310,4,52,Needs_Maintenance
+AST0139,Transport Vehicle,3,13025,25.35,14,662,7,77,Needs_Maintenance
+AST0140,Support Equipment,13,7562,46.78,4,528,3,100,Ready
+AST0141,Generator,14,5205,45.74,7,540,6,79,Needs_Maintenance
+AST0142,Support Equipment,18,3078,32.72,2,419,3,42,Needs_Maintenance
+AST0143,Power System,4,13028,50.49,11,444,6,39,Unavailable
+AST0144,Power System,18,2939,43.25,5,685,1,84,Ready
+AST0145,Power System,5,3484,43.93,4,558,6,38,Needs_Maintenance
+AST0146,Power System,16,10951,71.73,5,236,5,81,Needs_Maintenance
+AST0147,Power System,1,10153,35.63,9,439,4,31,Needs_Maintenance
+AST0148,Communication Unit,14,11148,64.93,0,214,3,54,Needs_Maintenance
+AST0149,Transport Vehicle,15,13593,59.95,6,85,6,42,Unavailable
+AST0150,Power System,9,785,59.77,8,85,6,80,Ready
+AST0151,Generator,15,14239,66.41,1,489,3,87,Needs_Maintenance
+AST0152,Generator,17,7631,58.39,9,65,7,63,Needs_Maintenance
+AST0153,Generator,4,4383,81.55,14,646,4,64,Needs_Maintenance
+AST0154,Generator,12,7836,67.29,4,663,4,32,Unavailable
+AST0155,Communication Unit,5,7810,58.29,9,627,6,88,Needs_Maintenance
+AST0156,Generator,5,1719,78.08,3,64,0,99,Ready
+AST0157,Power System,11,14075,62.43,5,343,1,77,Ready
+AST0158,Support Equipment,6,13372,40.38,5,352,4,93,Ready
+AST0159,Generator,7,12935,34.5,10,158,4,48,Ready
+AST0160,Communication Unit,14,6968,30.66,15,589,2,96,Ready
+AST0161,Communication Unit,11,1531,82.96,1,491,5,34,Unavailable
+AST0162,Generator,13,9167,69.71,1,658,4,96,Needs_Maintenance
+AST0163,Support Equipment,2,4813,85.62,3,463,1,40,Ready
+AST0164,Generator,7,10753,62.23,0,225,5,97,Ready
+AST0165,Communication Unit,20,9657,53.14,8,313,5,98,Needs_Maintenance
+AST0166,Transport Vehicle,4,9535,24.18,13,615,3,30,Needs_Maintenance
+AST0167,Power System,8,5098,67.01,13,466,3,92,Ready
+AST0168,Communication Unit,20,262,60.75,12,88,3,58,Ready
+AST0169,Generator,19,2074,89.31,6,303,3,41,Needs_Maintenance
+AST0170,Power System,13,3391,36.74,15,680,2,70,Ready
+AST0171,Generator,14,8561,57.15,11,435,4,31,Unavailable
+AST0172,Generator,10,731,65.57,6,682,3,66,Needs_Maintenance
+AST0173,Transport Vehicle,11,1005,65.12,14,135,6,74,Needs_Maintenance
+AST0174,Power System,2,11763,59.29,2,50,0,77,Ready
+AST0175,Power System,9,11545,74.38,14,432,3,53,Needs_Maintenance
+AST0176,Transport Vehicle,17,2114,34.35,10,340,4,51,Needs_Maintenance
+AST0177,Communication Unit,3,9933,70.79,14,347,3,40,Needs_Maintenance
+AST0178,Generator,6,7996,63.38,11,646,2,87,Ready
+AST0179,Support Equipment,5,304,82.73,2,347,1,75,Ready
+AST0180,Generator,5,681,79.3,0,649,1,58,Ready
+AST0181,Generator,15,5775,42.06,2,245,4,64,Needs_Maintenance
+AST0182,Communication Unit,17,9132,39.34,2,109,6,44,Needs_Maintenance
+AST0183,Generator,9,14224,88.72,3,533,1,89,Ready
+AST0184,Transport Vehicle,3,5447,56.91,3,90,7,71,Ready
+AST0185,Transport Vehicle,20,10011,83.45,2,296,1,72,Needs_Maintenance
+AST0186,Power System,17,14030,31.47,15,112,0,78,Ready
+AST0187,Support Equipment,10,2743,65.0,9,589,4,93,Ready
+AST0188,Generator,3,8117,76.69,15,177,6,61,Needs_Maintenance
+AST0189,Generator,18,2397,86.32,11,343,4,93,Needs_Maintenance
+AST0190,Communication Unit,18,974,43.61,7,660,1,31,Needs_Maintenance
+AST0191,Transport Vehicle,17,5660,70.75,7,101,1,53,Ready
+AST0192,Support Equipment,3,14631,57.72,12,629,1,95,Ready
+AST0193,Power System,3,789,24.24,12,604,5,67,Ready
+AST0194,Transport Vehicle,6,4100,68.3,0,401,2,60,Ready
+AST0195,Power System,13,14398,68.31,6,28,3,55,Needs_Maintenance
+AST0196,Communication Unit,15,11433,85.14,10,537,7,58,Unavailable
+AST0197,Communication Unit,9,9714,54.81,1,58,2,96,Ready
+AST0198,Generator,4,14389,36.12,0,498,4,54,Needs_Maintenance
+AST0199,Support Equipment,14,771,23.12,2,297,7,77,Needs_Maintenance
+AST0200,Power System,5,8027,49.09,15,134,0,94,Ready
+AST0201,Transport Vehicle,2,1271,41.13,3,331,3,82,Ready
+AST0202,Communication Unit,11,5691,73.28,12,249,0,96,Ready
+AST0203,Generator,9,12018,44.8,5,550,6,47,Unavailable
+AST0204,Generator,3,9235,86.43,9,75,5,38,Needs_Maintenance
+AST0205,Power System,9,6442,87.36,15,654,4,67,Needs_Maintenance
+AST0206,Communication Unit,3,1549,63.46,13,168,5,50,Ready
+AST0207,Support Equipment,2,12029,85.01,4,503,4,94,Ready
+AST0208,Communication Unit,12,2639,73.26,15,355,0,50,Ready
+AST0209,Power System,10,4059,58.28,14,225,0,56,Ready
+AST0210,Power System,9,13283,32.62,14,664,0,99,Ready
+AST0211,Communication Unit,15,6385,52.1,13,531,4,73,Needs_Maintenance
+AST0212,Power System,8,5532,59.26,3,146,1,57,Ready
+AST0213,Communication Unit,5,4360,80.48,7,241,0,74,Ready
+AST0214,Transport Vehicle,11,2461,53.69,10,344,5,46,Needs_Maintenance
+AST0215,Communication Unit,2,6264,82.84,15,35,6,69,Ready
+AST0216,Communication Unit,15,13493,67.2,11,702,3,32,Unavailable
+AST0217,Power System,6,11944,29.59,15,1,4,95,Ready
+AST0218,Power System,8,3770,89.65,13,153,7,75,Needs_Maintenance
+AST0219,Generator,5,1853,56.91,3,429,5,59,Needs_Maintenance
+AST0220,Generator,16,8200,47.43,12,508,2,98,Ready
+AST0221,Transport Vehicle,18,10644,66.14,9,126,6,38,Unavailable
+AST0222,Generator,6,2038,27.62,11,491,2,40,Ready
+AST0223,Communication Unit,5,8662,64.56,15,482,3,98,Ready
+AST0224,Power System,16,6076,54.88,12,345,1,95,Ready
+AST0225,Generator,13,13240,48.47,1,221,0,60,Ready
+AST0226,Generator,5,12771,86.71,14,723,4,62,Unavailable
+AST0227,Transport Vehicle,13,10223,56.58,2,25,5,68,Needs_Maintenance
+AST0228,Transport Vehicle,17,6688,35.34,5,528,7,75,Unavailable
+AST0229,Communication Unit,18,8716,52.13,7,182,0,66,Ready
+AST0230,Power System,8,6404,84.36,7,499,5,89,Needs_Maintenance
+AST0231,Transport Vehicle,13,7445,32.33,14,641,4,60,Needs_Maintenance
+AST0232,Generator,19,13016,34.98,10,42,2,40,Needs_Maintenance
+AST0233,Power System,3,7975,20.91,14,481,0,31,Ready
+AST0234,Power System,8,9186,20.99,8,439,3,56,Ready
+AST0235,Generator,2,6733,78.06,6,402,1,31,Ready
+AST0236,Transport Vehicle,8,14762,71.25,12,546,3,50,Needs_Maintenance
+AST0237,Generator,13,697,44.85,1,345,1,87,Ready
+AST0238,Power System,13,3162,68.88,7,45,6,34,Needs_Maintenance
+AST0239,Support Equipment,1,2436,47.66,6,646,5,81,Ready
+AST0240,Support Equipment,6,12980,86.7,7,21,0,74,Ready
+AST0241,Communication Unit,19,9979,87.69,11,634,0,49,Needs_Maintenance
+AST0242,Generator,16,672,47.5,2,70,6,90,Ready
+AST0243,Generator,8,7621,79.8,6,48,1,67,Ready
+AST0244,Communication Unit,1,6271,74.12,9,491,2,49,Ready
+AST0245,Communication Unit,16,7197,41.7,12,551,4,54,Needs_Maintenance
+AST0246,Communication Unit,9,2190,36.24,8,287,3,31,Ready
+AST0247,Power System,13,14092,52.08,15,10,6,61,Needs_Maintenance
+AST0248,Generator,11,6666,74.69,2,542,7,55,Unavailable
+AST0249,Power System,13,11961,87.21,13,274,7,99,Needs_Maintenance
+AST0250,Communication Unit,10,12564,73.45,9,600,5,70,Unavailable
+AST0251,Generator,4,4724,79.86,5,381,6,96,Needs_Maintenance
+AST0252,Power System,6,1733,62.21,1,329,3,30,Needs_Maintenance
+AST0253,Power System,7,13353,78.48,1,479,3,80,Needs_Maintenance
+AST0254,Communication Unit,5,1617,74.91,4,15,5,34,Needs_Maintenance
+AST0255,Generator,11,12585,46.39,4,516,5,42,Unavailable
+AST0256,Communication Unit,13,10949,58.64,12,191,0,48,Ready
+AST0257,Generator,19,3748,76.33,6,168,3,41,Needs_Maintenance
+AST0258,Support Equipment,10,13240,23.22,11,521,4,77,Needs_Maintenance
+AST0259,Transport Vehicle,10,11880,76.57,1,621,7,54,Unavailable
+AST0260,Transport Vehicle,11,1637,32.45,10,137,4,86,Ready
+AST0261,Transport Vehicle,7,14457,56.03,13,154,1,64,Ready
+AST0262,Communication Unit,18,13468,76.58,12,388,6,34,Unavailable
+AST0263,Support Equipment,4,3237,37.77,6,209,5,51,Ready
+AST0264,Generator,2,7085,37.21,4,272,0,86,Ready
+AST0265,Power System,14,197,48.19,13,143,4,76,Ready
+AST0266,Generator,13,11507,82.62,5,611,2,83,Needs_Maintenance
+AST0267,Power System,12,14291,20.03,7,69,7,32,Unavailable
+AST0268,Generator,7,12822,83.1,9,247,0,82,Ready
+AST0269,Support Equipment,2,13024,30.77,12,261,0,60,Ready
+AST0270,Power System,13,3850,89.31,13,79,4,98,Ready
+AST0271,Communication Unit,14,11449,86.84,11,658,2,62,Needs_Maintenance
+AST0272,Generator,17,12975,54.63,3,623,1,79,Needs_Maintenance
+AST0273,Generator,9,8635,55.89,12,605,4,45,Needs_Maintenance
+AST0274,Power System,17,8274,53.71,6,525,2,68,Needs_Maintenance
+AST0275,Communication Unit,8,8203,64.48,5,621,0,75,Ready
+AST0276,Communication Unit,2,5513,26.35,15,330,7,76,Ready
+AST0277,Support Equipment,13,14367,22.28,9,189,2,73,Ready
+AST0278,Communication Unit,3,4766,24.04,1,95,0,38,Ready
+AST0279,Communication Unit,16,710,51.11,14,617,6,79,Needs_Maintenance
+AST0280,Communication Unit,6,1827,39.29,7,8,4,89,Ready
+AST0281,Transport Vehicle,19,10582,63.54,9,67,5,44,Needs_Maintenance
+AST0282,Support Equipment,7,1954,89.47,15,496,4,65,Needs_Maintenance
+AST0283,Generator,10,10900,47.04,8,191,6,92,Needs_Maintenance
+AST0284,Power System,9,5155,60.17,4,366,3,98,Ready
+AST0285,Generator,2,10371,49.09,9,521,3,70,Ready
+AST0286,Support Equipment,15,14826,79.31,3,117,3,53,Needs_Maintenance
+AST0287,Power System,5,2424,83.16,5,267,4,78,Ready
+AST0288,Support Equipment,4,12919,81.41,15,611,1,47,Needs_Maintenance
+AST0289,Communication Unit,20,9469,88.21,7,485,4,36,Unavailable
+AST0290,Power System,4,14818,21.93,10,509,7,33,Unavailable
+AST0291,Communication Unit,18,9383,78.79,14,298,6,98,Needs_Maintenance
+AST0292,Generator,4,14289,72.62,2,164,7,89,Needs_Maintenance
+AST0293,Generator,17,13271,36.01,9,376,6,84,Needs_Maintenance
+AST0294,Power System,12,14649,86.94,10,653,5,45,Unavailable
+AST0295,Power System,17,5874,30.37,10,268,2,58,Ready
+AST0296,Support Equipment,10,6619,67.57,0,549,4,52,Needs_Maintenance
+AST0297,Support Equipment,1,11083,35.74,15,74,4,43,Ready
+AST0298,Communication Unit,18,14648,50.2,3,508,0,78,Ready
+AST0299,Power System,18,14514,70.34,14,73,6,62,Unavailable
+AST0300,Generator,14,1849,59.43,3,308,0,54,Ready
+AST0301,Support Equipment,15,10967,49.93,0,199,0,50,Ready
+AST0302,Support Equipment,12,881,42.84,8,130,4,46,Ready
+AST0303,Generator,4,7648,78.78,2,572,1,52,Ready
+AST0304,Support Equipment,3,11340,30.07,4,615,2,86,Ready
+AST0305,Communication Unit,20,6923,50.11,15,487,2,87,Ready
+AST0306,Power System,12,2205,83.26,5,151,7,43,Unavailable
+AST0307,Generator,7,3967,79.21,7,669,6,49,Unavailable
+AST0308,Power System,11,7293,48.07,5,206,5,59,Needs_Maintenance
+AST0309,Support Equipment,1,5076,73.42,2,179,6,48,Needs_Maintenance
+AST0310,Support Equipment,6,12834,77.62,5,197,1,82,Ready
+AST0311,Generator,15,2213,82.22,0,89,1,85,Ready
+AST0312,Communication Unit,15,5979,58.12,3,434,2,52,Needs_Maintenance
+AST0313,Transport Vehicle,19,13665,34.31,5,183,3,91,Ready
+AST0314,Generator,11,4070,37.87,15,209,0,62,Ready
+AST0315,Transport Vehicle,2,10283,40.7,6,493,0,47,Ready
+AST0316,Transport Vehicle,14,9359,61.57,10,130,2,62,Ready
+AST0317,Communication Unit,2,7364,22.3,12,665,6,61,Needs_Maintenance
+AST0318,Transport Vehicle,4,1677,64.52,10,13,1,90,Ready
+AST0319,Transport Vehicle,17,9303,45.5,9,634,6,83,Unavailable
+AST0320,Communication Unit,3,2374,40.67,2,106,5,46,Ready
+AST0321,Transport Vehicle,13,4969,81.56,8,375,3,48,Needs_Maintenance
+AST0322,Transport Vehicle,9,10106,52.2,11,582,2,99,Ready
+AST0323,Transport Vehicle,7,6844,26.65,11,707,0,63,Ready
+AST0324,Generator,15,2526,77.87,6,698,4,54,Unavailable
+AST0325,Generator,11,13589,23.33,13,99,6,97,Ready
+AST0326,Generator,20,5646,70.87,0,594,1,40,Needs_Maintenance
+AST0327,Communication Unit,2,6952,74.17,1,587,4,45,Needs_Maintenance
+AST0328,Support Equipment,15,12694,44.68,0,192,5,90,Needs_Maintenance
+AST0329,Transport Vehicle,14,13166,77.74,10,325,2,36,Needs_Maintenance
+AST0330,Transport Vehicle,20,2651,56.1,8,726,6,45,Unavailable
+AST0331,Communication Unit,11,6511,52.43,8,467,0,45,Ready
+AST0332,Transport Vehicle,3,11949,23.18,6,367,6,69,Needs_Maintenance
+AST0333,Generator,17,107,40.3,9,318,3,41,Needs_Maintenance
+AST0334,Support Equipment,12,8187,85.17,2,144,7,64,Unavailable
+AST0335,Power System,15,2655,47.43,12,384,4,50,Needs_Maintenance
+AST0336,Transport Vehicle,16,575,58.27,14,216,3,79,Ready
+AST0337,Generator,5,5516,57.24,4,361,5,72,Ready
+AST0338,Power System,20,10503,61.33,14,324,0,46,Needs_Maintenance
+AST0339,Support Equipment,6,8776,24.29,3,15,4,61,Ready
+AST0340,Power System,19,7339,45.35,15,217,5,70,Needs_Maintenance
+AST0341,Generator,5,6810,70.62,6,492,3,35,Needs_Maintenance
+AST0342,Power System,3,5100,34.04,13,547,3,56,Ready
+AST0343,Communication Unit,1,4754,34.25,8,183,7,49,Needs_Maintenance
+AST0344,Power System,6,8178,20.71,11,270,4,54,Ready
+AST0345,Transport Vehicle,15,6163,50.62,1,467,0,95,Ready
+AST0346,Transport Vehicle,2,2385,81.79,12,612,3,38,Needs_Maintenance
+AST0347,Communication Unit,3,5323,23.63,7,519,2,82,Ready
+AST0348,Generator,17,13621,33.38,15,542,7,90,Unavailable
+AST0349,Transport Vehicle,12,14989,41.71,14,467,5,67,Needs_Maintenance
+AST0350,Support Equipment,18,7071,71.22,8,305,4,32,Unavailable
+AST0351,Transport Vehicle,15,12855,64.84,9,144,1,99,Ready
+AST0352,Transport Vehicle,12,3625,49.12,13,111,1,84,Ready
+AST0353,Generator,16,11631,73.13,9,232,0,30,Needs_Maintenance
+AST0354,Power System,8,14821,62.67,8,691,2,99,Ready
+AST0355,Transport Vehicle,14,2922,82.72,13,584,3,74,Needs_Maintenance
+AST0356,Communication Unit,17,5043,77.26,9,722,1,76,Needs_Maintenance
+AST0357,Power System,8,6630,37.7,13,592,0,55,Ready
+AST0358,Support Equipment,15,11216,39.0,6,500,5,43,Unavailable
+AST0359,Generator,14,358,28.77,14,595,7,83,Needs_Maintenance
+AST0360,Support Equipment,18,382,43.59,8,554,2,100,Ready
+AST0361,Power System,20,14037,89.97,8,273,2,75,Needs_Maintenance
+AST0362,Power System,7,1998,48.4,13,703,6,60,Needs_Maintenance
+AST0363,Power System,3,4235,35.43,2,173,0,88,Ready
+AST0364,Support Equipment,12,6729,73.37,3,7,0,58,Ready
+AST0365,Power System,3,11268,57.97,15,155,6,46,Needs_Maintenance
+AST0366,Support Equipment,20,10559,30.47,1,522,7,43,Unavailable
+AST0367,Power System,14,3300,46.65,9,546,3,65,Needs_Maintenance
+AST0368,Communication Unit,15,5210,49.01,2,548,0,87,Ready
+AST0369,Power System,14,7267,72.77,10,518,6,53,Unavailable
+AST0370,Support Equipment,7,712,21.45,10,215,3,92,Ready
+AST0371,Transport Vehicle,17,14303,38.83,4,134,7,54,Unavailable
+AST0372,Power System,12,787,56.23,4,285,3,88,Ready
+AST0373,Transport Vehicle,20,3790,38.82,5,126,4,61,Needs_Maintenance
+AST0374,Communication Unit,4,8904,63.99,12,439,2,47,Ready
+AST0375,Generator,9,2407,53.73,6,686,5,66,Needs_Maintenance
+AST0376,Communication Unit,6,7233,45.32,6,152,2,55,Ready
+AST0377,Power System,16,11305,86.44,0,331,2,38,Needs_Maintenance
+AST0378,Transport Vehicle,2,6609,64.25,15,538,4,93,Ready
+AST0379,Transport Vehicle,8,10073,29.1,13,383,3,49,Ready
+AST0380,Support Equipment,11,6006,59.21,15,115,3,83,Ready
+AST0381,Transport Vehicle,13,2691,74.65,1,482,0,59,Ready
+AST0382,Support Equipment,17,10988,69.59,11,284,4,82,Needs_Maintenance
+AST0383,Generator,8,13935,32.05,8,75,0,92,Ready
+AST0384,Power System,18,14318,88.07,9,166,4,40,Unavailable
+AST0385,Support Equipment,18,12250,51.42,1,189,0,60,Ready
+AST0386,Generator,14,7283,31.13,5,78,1,78,Ready
+AST0387,Transport Vehicle,15,5348,32.61,10,602,6,48,Unavailable
+AST0388,Transport Vehicle,6,8866,26.88,10,688,2,41,Needs_Maintenance
+AST0389,Generator,11,10202,76.25,15,21,2,44,Ready
+AST0390,Transport Vehicle,13,5208,28.54,0,566,7,60,Unavailable
+AST0391,Generator,1,3704,28.76,2,184,5,72,Ready
+AST0392,Support Equipment,6,769,79.53,1,222,6,66,Needs_Maintenance
+AST0393,Support Equipment,9,4464,44.12,2,328,3,58,Ready
+AST0394,Generator,8,7429,22.16,4,179,5,55,Ready
+AST0395,Support Equipment,11,1383,23.63,10,112,1,31,Ready
+AST0396,Support Equipment,19,1023,29.95,9,726,7,44,Unavailable
+AST0397,Support Equipment,9,1225,34.94,15,59,5,33,Ready
+AST0398,Communication Unit,17,1629,66.56,5,327,7,79,Needs_Maintenance
+AST0399,Power System,12,14146,31.01,8,621,2,67,Needs_Maintenance
+AST0400,Transport Vehicle,14,9886,28.32,11,669,3,52,Needs_Maintenance
+AST0401,Communication Unit,15,8538,73.53,10,191,1,88,Ready
+AST0402,Support Equipment,16,3811,66.97,14,200,2,57,Ready
+AST0403,Generator,20,8104,50.47,14,312,6,95,Needs_Maintenance
+AST0404,Support Equipment,1,9852,58.45,15,708,0,37,Ready
+AST0405,Power System,10,6374,41.84,9,35,4,58,Ready
+AST0406,Support Equipment,8,10692,53.78,11,379,1,40,Ready
+AST0407,Generator,18,10535,55.47,11,387,3,47,Needs_Maintenance
+AST0408,Power System,1,3964,47.11,12,237,7,84,Ready
+AST0409,Support Equipment,2,10231,83.46,3,616,5,79,Needs_Maintenance
+AST0410,Power System,1,13317,21.12,6,519,6,43,Needs_Maintenance
+AST0411,Transport Vehicle,1,7933,74.75,5,283,5,38,Needs_Maintenance
+AST0412,Transport Vehicle,9,11361,28.71,1,1,1,40,Ready
+AST0413,Support Equipment,13,6888,75.83,9,464,6,92,Needs_Maintenance
+AST0414,Power System,1,326,63.11,10,230,3,96,Ready
+AST0415,Generator,13,11839,79.03,10,172,1,82,Ready
+AST0416,Support Equipment,20,364,26.83,10,87,3,68,Ready
+AST0417,Transport Vehicle,7,9687,59.13,14,553,5,85,Needs_Maintenance
+AST0418,Transport Vehicle,2,11849,55.08,14,123,2,57,Ready
+AST0419,Support Equipment,6,13845,69.43,7,298,6,68,Needs_Maintenance
+AST0420,Power System,7,745,57.4,6,690,0,54,Ready
+AST0421,Transport Vehicle,14,14646,57.85,14,575,2,50,Needs_Maintenance
+AST0422,Power System,18,7644,50.07,14,484,0,39,Needs_Maintenance
+AST0423,Transport Vehicle,15,13806,41.62,6,165,5,72,Needs_Maintenance
+AST0424,Transport Vehicle,2,5669,53.76,13,699,7,44,Unavailable
+AST0425,Communication Unit,10,3090,28.29,14,383,6,77,Needs_Maintenance
+AST0426,Transport Vehicle,12,13775,87.31,7,209,2,50,Needs_Maintenance
+AST0427,Generator,17,10191,70.01,11,432,2,89,Ready
+AST0428,Support Equipment,8,2604,86.67,11,389,1,79,Ready
+AST0429,Support Equipment,11,11064,35.87,12,560,4,52,Needs_Maintenance
+AST0430,Power System,3,13637,81.55,13,224,5,42,Needs_Maintenance
+AST0431,Transport Vehicle,6,13369,76.62,10,3,3,98,Ready
+AST0432,Generator,9,9446,67.4,0,372,5,33,Unavailable
+AST0433,Power System,6,687,63.75,14,687,3,38,Needs_Maintenance
+AST0434,Communication Unit,9,12863,42.16,12,446,6,64,Needs_Maintenance
+AST0435,Power System,7,10113,77.15,0,611,3,50,Needs_Maintenance
+AST0436,Power System,9,9277,55.11,7,116,7,87,Needs_Maintenance
+AST0437,Transport Vehicle,18,4179,24.96,3,270,0,47,Ready
+AST0438,Communication Unit,12,3448,41.9,4,447,3,72,Ready
+AST0439,Power System,8,6399,85.47,7,368,3,35,Needs_Maintenance
+AST0440,Generator,8,3931,79.55,4,253,1,96,Ready
+AST0441,Generator,18,9533,88.73,9,317,2,41,Needs_Maintenance
+AST0442,Support Equipment,20,8481,63.96,15,415,5,41,Unavailable
+AST0443,Communication Unit,15,13828,37.33,3,95,5,95,Ready
+AST0444,Communication Unit,7,9272,31.4,11,24,6,31,Needs_Maintenance
+AST0445,Support Equipment,11,9990,33.08,5,628,6,44,Unavailable
+AST0446,Power System,20,1815,21.39,12,663,7,52,Unavailable
+AST0447,Communication Unit,16,10885,47.35,14,50,3,58,Ready
+AST0448,Generator,4,12428,33.4,11,502,4,36,Needs_Maintenance
+AST0449,Generator,6,6550,48.82,4,718,5,57,Needs_Maintenance
+AST0450,Transport Vehicle,3,13330,85.45,13,498,6,43,Unavailable
+AST0451,Communication Unit,9,12725,50.14,6,335,3,73,Ready
+AST0452,Power System,10,5533,81.46,15,79,6,59,Needs_Maintenance
+AST0453,Support Equipment,14,1198,62.39,13,582,7,61,Unavailable
+AST0454,Support Equipment,11,7196,37.3,9,27,0,99,Ready
+AST0455,Power System,18,2426,44.91,6,271,0,35,Ready
+AST0456,Transport Vehicle,12,11539,25.87,12,562,6,56,Unavailable
+AST0457,Support Equipment,12,9187,43.34,3,247,0,53,Ready
+AST0458,Communication Unit,13,6516,67.43,11,591,6,63,Unavailable
+AST0459,Transport Vehicle,13,7080,25.05,12,387,3,69,Ready
+AST0460,Communication Unit,19,6863,34.38,4,702,1,76,Ready
+AST0461,Generator,19,1774,46.7,12,559,4,53,Needs_Maintenance
+AST0462,Transport Vehicle,14,11201,88.74,2,361,3,94,Needs_Maintenance
+AST0463,Support Equipment,4,8050,74.94,14,488,1,47,Ready
+AST0464,Transport Vehicle,13,9222,71.34,3,352,1,73,Ready
+AST0465,Transport Vehicle,8,12676,28.13,14,701,5,86,Needs_Maintenance
+AST0466,Transport Vehicle,19,9015,74.67,13,256,3,57,Needs_Maintenance
+AST0467,Transport Vehicle,12,11232,74.97,3,222,3,100,Ready
+AST0468,Communication Unit,18,14707,62.08,2,1,6,52,Unavailable
+AST0469,Generator,6,6149,89.33,12,546,1,63,Ready
+AST0470,Power System,18,1189,42.77,9,446,1,40,Ready
+AST0471,Transport Vehicle,19,4678,85.89,4,79,1,64,Ready
+AST0472,Support Equipment,5,9227,84.03,15,236,6,71,Needs_Maintenance
+AST0473,Transport Vehicle,9,10587,20.8,4,334,5,57,Needs_Maintenance
+AST0474,Support Equipment,3,255,51.51,10,349,3,53,Ready
+AST0475,Communication Unit,10,9362,88.4,6,98,1,37,Ready
+AST0476,Support Equipment,19,2058,27.22,3,82,0,82,Ready
+AST0477,Power System,3,10793,58.34,12,502,3,33,Needs_Maintenance
+AST0478,Generator,15,6444,88.53,3,477,6,34,Unavailable
+AST0479,Support Equipment,1,5879,58.88,8,704,5,78,Needs_Maintenance
+AST0480,Support Equipment,7,12511,33.29,5,550,0,59,Ready
+AST0481,Generator,12,6244,60.75,14,14,6,92,Ready
+AST0482,Power System,17,5163,34.31,3,392,2,76,Ready
+AST0483,Transport Vehicle,20,3930,56.38,1,347,3,55,Needs_Maintenance
+AST0484,Support Equipment,5,9146,25.18,5,310,2,86,Ready
+AST0485,Generator,4,8931,62.38,15,386,6,66,Needs_Maintenance
+AST0486,Communication Unit,12,10530,56.18,15,209,6,36,Unavailable
+AST0487,Generator,20,9894,71.81,1,357,6,69,Unavailable
+AST0488,Communication Unit,18,6759,64.15,4,601,1,68,Needs_Maintenance
+AST0489,Power System,17,541,58.47,5,568,5,91,Needs_Maintenance
+AST0490,Transport Vehicle,19,6140,68.28,3,94,1,82,Ready
+AST0491,Generator,9,14226,30.08,13,93,5,33,Needs_Maintenance
+AST0492,Support Equipment,4,6025,61.68,12,340,4,54,Ready
+AST0493,Power System,2,14578,32.05,2,597,1,36,Ready
+AST0494,Generator,4,7458,84.79,6,445,2,57,Ready
+AST0495,Support Equipment,2,4728,24.78,1,22,5,98,Ready
+AST0496,Generator,15,6470,50.13,12,291,1,96,Ready
+AST0497,Communication Unit,2,9628,68.71,10,485,3,49,Needs_Maintenance
+AST0498,Generator,4,11992,52.06,13,306,6,40,Needs_Maintenance
+AST0499,Generator,6,1048,26.45,5,634,5,96,Ready
+AST0500,Generator,7,11665,58.74,12,128,5,36,Needs_Maintenance
+AST0501,Power System,10,8279,64.91,3,625,1,52,Needs_Maintenance
+AST0502,Generator,19,6215,69.27,5,273,4,90,Needs_Maintenance
+AST0503,Support Equipment,19,559,46.13,3,442,1,100,Ready
+AST0504,Communication Unit,12,7668,59.46,3,503,7,63,Unavailable
+AST0505,Communication Unit,3,4746,51.55,14,130,2,48,Ready
+AST0506,Generator,13,492,67.04,3,132,2,87,Ready
+AST0507,Power System,18,12230,60.85,8,597,5,38,Unavailable
+AST0508,Power System,8,1887,56.8,6,482,5,77,Needs_Maintenance
+AST0509,Support Equipment,15,13232,37.47,2,390,1,70,Ready
+AST0510,Generator,1,7474,20.14,2,593,2,77,Ready
+AST0511,Communication Unit,3,10549,32.19,5,325,2,74,Ready
+AST0512,Power System,8,1238,28.19,5,69,4,54,Ready
+AST0513,Generator,4,12100,51.44,3,660,3,54,Needs_Maintenance
+AST0514,Power System,16,4841,62.86,14,448,4,48,Needs_Maintenance
+AST0515,Power System,10,7518,34.92,14,528,7,68,Needs_Maintenance
+AST0516,Communication Unit,12,6462,85.73,8,617,0,56,Needs_Maintenance
+AST0517,Transport Vehicle,14,2554,20.47,3,165,6,92,Ready
+AST0518,Support Equipment,14,9758,74.06,8,488,4,97,Needs_Maintenance
+AST0519,Support Equipment,2,3774,63.76,15,713,7,48,Unavailable
+AST0520,Communication Unit,5,1477,46.15,3,709,1,57,Ready
+AST0521,Power System,5,6801,23.53,1,426,3,62,Ready
+AST0522,Generator,6,2697,63.92,1,697,1,39,Ready
+AST0523,Power System,13,241,46.99,4,265,6,59,Needs_Maintenance
+AST0524,Communication Unit,9,2759,85.54,3,612,7,51,Unavailable
+AST0525,Support Equipment,15,4696,57.94,6,342,0,32,Ready
+AST0526,Power System,14,9131,85.78,13,726,3,77,Needs_Maintenance
+AST0527,Support Equipment,7,11910,35.43,10,278,5,31,Needs_Maintenance
+AST0528,Generator,20,14070,70.8,4,674,2,83,Needs_Maintenance
+AST0529,Support Equipment,2,5761,63.21,5,439,4,35,Needs_Maintenance
+AST0530,Support Equipment,7,6242,71.76,9,157,7,69,Needs_Maintenance
+AST0531,Transport Vehicle,6,12209,35.03,3,422,1,31,Ready
+AST0532,Transport Vehicle,17,5726,66.55,12,251,0,31,Ready
+AST0533,Transport Vehicle,2,8887,54.86,11,609,2,84,Ready
+AST0534,Support Equipment,3,10196,72.0,1,530,4,89,Ready
+AST0535,Communication Unit,5,8572,42.89,12,327,2,35,Ready
+AST0536,Support Equipment,5,523,82.3,9,97,4,48,Ready
+AST0537,Communication Unit,1,7099,25.9,8,513,7,56,Needs_Maintenance
+AST0538,Communication Unit,8,12657,76.5,9,216,5,30,Unavailable
+AST0539,Transport Vehicle,12,4349,80.29,14,132,3,62,Ready
+AST0540,Power System,4,1850,77.21,6,260,7,69,Needs_Maintenance
+AST0541,Generator,13,4857,55.89,3,125,2,61,Ready
+AST0542,Transport Vehicle,15,2067,50.69,2,82,2,98,Ready
+AST0543,Transport Vehicle,11,4188,89.74,9,283,2,46,Needs_Maintenance
+AST0544,Power System,10,4278,36.04,13,683,3,37,Needs_Maintenance
+AST0545,Generator,3,7889,58.28,14,59,0,86,Ready
+AST0546,Support Equipment,14,3046,66.95,15,544,4,71,Needs_Maintenance
+AST0547,Support Equipment,16,9741,69.06,2,161,7,38,Unavailable
+AST0548,Transport Vehicle,10,5494,34.28,8,284,7,64,Needs_Maintenance
+AST0549,Generator,10,7980,65.78,4,106,5,100,Ready
+AST0550,Transport Vehicle,12,10623,77.29,12,105,2,82,Ready
+AST0551,Communication Unit,9,5175,23.5,14,439,6,83,Needs_Maintenance
+AST0552,Transport Vehicle,1,10512,83.81,2,228,7,54,Needs_Maintenance
+AST0553,Transport Vehicle,5,12081,22.07,14,700,3,96,Ready
+AST0554,Support Equipment,20,7330,44.92,4,582,0,91,Ready
+AST0555,Support Equipment,8,11102,21.11,15,318,7,84,Needs_Maintenance
+AST0556,Support Equipment,11,14047,25.4,1,464,4,75,Needs_Maintenance
+AST0557,Communication Unit,12,13786,83.78,10,599,3,53,Unavailable
+AST0558,Support Equipment,1,13020,44.84,3,472,5,75,Needs_Maintenance
+AST0559,Generator,20,1631,49.73,9,56,5,51,Needs_Maintenance
+AST0560,Power System,11,13174,35.07,1,625,4,40,Unavailable
+AST0561,Generator,5,3090,61.8,1,13,2,77,Ready
+AST0562,Generator,15,7255,61.64,11,440,5,37,Unavailable
+AST0563,Support Equipment,5,4593,46.05,7,18,0,68,Ready
+AST0564,Power System,12,9435,43.31,0,694,3,64,Needs_Maintenance
+AST0565,Power System,5,1033,81.95,15,113,7,78,Needs_Maintenance
+AST0566,Power System,17,1560,46.83,15,229,0,75,Ready
+AST0567,Communication Unit,17,14240,54.55,15,171,2,67,Ready
+AST0568,Support Equipment,12,2823,39.83,13,295,0,37,Ready
+AST0569,Power System,15,10804,75.07,6,189,0,83,Ready
+AST0570,Communication Unit,15,385,47.82,4,426,1,66,Ready
+AST0571,Transport Vehicle,6,364,55.95,14,79,0,69,Ready
+AST0572,Transport Vehicle,12,10659,37.74,10,658,4,63,Needs_Maintenance
+AST0573,Communication Unit,20,6916,89.14,7,182,3,46,Needs_Maintenance
+AST0574,Communication Unit,18,11739,40.4,0,499,1,62,Needs_Maintenance
+AST0575,Support Equipment,14,14524,73.95,10,708,3,76,Unavailable
+AST0576,Support Equipment,2,14065,49.92,6,71,3,81,Ready
+AST0577,Transport Vehicle,9,13614,34.44,4,248,2,38,Ready
+AST0578,Power System,5,13208,75.98,3,146,2,62,Ready
+AST0579,Transport Vehicle,20,1862,43.35,6,618,1,89,Ready
+AST0580,Power System,1,11340,80.56,9,296,5,50,Needs_Maintenance
+AST0581,Power System,3,10673,84.07,14,582,6,87,Needs_Maintenance
+AST0582,Support Equipment,6,10561,80.19,1,470,2,98,Ready
+AST0583,Generator,5,140,22.45,11,506,6,39,Needs_Maintenance
+AST0584,Generator,5,5927,75.12,14,193,2,35,Ready
+AST0585,Communication Unit,1,8359,48.79,0,68,2,42,Ready
+AST0586,Support Equipment,17,1087,81.16,0,494,3,94,Ready
+AST0587,Power System,19,14187,64.66,10,52,1,49,Ready
+AST0588,Generator,14,14949,78.36,11,363,3,86,Needs_Maintenance
+AST0589,Power System,12,7904,54.96,15,474,7,75,Unavailable
+AST0590,Generator,10,7889,57.45,0,521,4,37,Needs_Maintenance
+AST0591,Generator,20,5817,30.11,14,431,3,39,Needs_Maintenance
+AST0592,Generator,18,12300,74.88,11,298,6,96,Needs_Maintenance
+AST0593,Support Equipment,11,14043,49.36,4,435,6,40,Unavailable
+AST0594,Transport Vehicle,2,3298,55.01,9,696,4,41,Needs_Maintenance
+AST0595,Power System,18,5474,74.96,6,691,0,39,Needs_Maintenance
+AST0596,Support Equipment,7,4890,61.92,1,198,0,54,Ready
+AST0597,Support Equipment,15,7283,34.08,9,128,4,78,Ready
+AST0598,Support Equipment,11,2624,61.32,7,532,4,78,Needs_Maintenance
+AST0599,Support Equipment,18,9377,48.53,3,411,3,40,Needs_Maintenance
+AST0600,Support Equipment,12,2579,52.87,11,65,4,91,Ready
+AST0601,Communication Unit,6,9985,21.98,2,694,7,65,Unavailable
+AST0602,Power System,20,10607,34.7,9,241,1,68,Ready
+AST0603,Support Equipment,13,5254,39.67,10,369,0,82,Ready
+AST0604,Power System,20,878,69.91,7,536,0,85,Ready
+AST0605,Communication Unit,16,12881,20.8,1,384,7,30,Unavailable
+AST0606,Communication Unit,18,9877,48.61,10,431,5,85,Needs_Maintenance
+AST0607,Power System,10,1592,84.68,10,83,7,33,Unavailable
+AST0608,Generator,8,14178,27.83,12,697,7,59,Unavailable
+AST0609,Transport Vehicle,18,760,56.15,2,611,4,41,Unavailable
+AST0610,Generator,1,1448,75.06,11,574,2,64,Ready
+AST0611,Generator,8,13715,85.98,2,286,2,81,Ready
+AST0612,Generator,6,9591,72.27,9,534,7,60,Unavailable
+AST0613,Support Equipment,5,12232,70.44,10,459,4,97,Ready
+AST0614,Communication Unit,15,10278,77.85,0,212,1,81,Ready
+AST0615,Generator,15,7951,51.23,5,126,2,36,Ready
+AST0616,Communication Unit,2,7256,76.41,1,413,5,51,Needs_Maintenance
+AST0617,Power System,1,2144,20.56,0,499,6,85,Ready
+AST0618,Transport Vehicle,11,7468,84.72,15,425,4,87,Needs_Maintenance
+AST0619,Power System,10,3616,51.03,1,554,7,93,Needs_Maintenance
+AST0620,Power System,18,14316,58.74,11,610,1,41,Needs_Maintenance
+AST0621,Support Equipment,18,13735,37.84,5,543,1,36,Needs_Maintenance
+AST0622,Transport Vehicle,17,9350,71.98,13,158,3,84,Ready
+AST0623,Power System,8,9268,25.36,3,112,1,91,Ready
+AST0624,Power System,15,4677,81.08,5,402,2,84,Ready
+AST0625,Transport Vehicle,8,827,77.97,11,122,7,65,Needs_Maintenance
+AST0626,Transport Vehicle,17,10819,35.12,8,273,6,53,Unavailable
+AST0627,Power System,12,11428,76.65,15,294,2,73,Ready
+AST0628,Transport Vehicle,8,13419,75.05,12,398,4,46,Needs_Maintenance
+AST0629,Power System,14,7568,64.26,9,471,6,31,Unavailable
+AST0630,Power System,4,442,46.15,11,207,4,42,Ready
+AST0631,Support Equipment,1,1547,39.0,9,110,1,60,Ready
+AST0632,Generator,1,10671,36.22,7,440,5,57,Needs_Maintenance
+AST0633,Power System,19,6681,42.3,0,278,0,89,Ready
+AST0634,Communication Unit,16,11951,83.25,12,568,6,56,Unavailable
+AST0635,Generator,14,6417,25.43,7,569,7,44,Unavailable
+AST0636,Generator,16,14994,78.02,8,482,3,62,Unavailable
+AST0637,Generator,5,626,44.42,5,114,0,49,Ready
+AST0638,Support Equipment,9,10188,56.51,9,477,1,71,Ready
+AST0639,Power System,2,13046,75.61,14,710,1,41,Needs_Maintenance
+AST0640,Support Equipment,18,10365,81.91,4,321,7,52,Unavailable
+AST0641,Power System,6,13207,44.13,5,179,0,43,Ready
+AST0642,Support Equipment,9,6848,52.33,15,219,3,54,Ready
+AST0643,Support Equipment,1,505,49.02,12,528,6,60,Needs_Maintenance
+AST0644,Communication Unit,9,14667,20.93,5,492,6,83,Needs_Maintenance
+AST0645,Support Equipment,16,14968,40.72,8,61,0,34,Ready
+AST0646,Transport Vehicle,13,8086,52.14,3,54,4,42,Needs_Maintenance
+AST0647,Communication Unit,9,9865,48.78,1,680,2,57,Needs_Maintenance
+AST0648,Support Equipment,13,14199,70.54,10,538,5,72,Unavailable
+AST0649,Generator,9,12892,46.94,10,65,4,76,Ready
+AST0650,Transport Vehicle,11,3840,54.26,8,612,6,100,Needs_Maintenance
+AST0651,Transport Vehicle,4,12566,50.07,15,586,2,67,Ready
+AST0652,Transport Vehicle,2,12519,71.84,1,704,5,96,Needs_Maintenance
+AST0653,Communication Unit,6,1946,80.41,15,171,5,91,Ready
+AST0654,Support Equipment,14,1578,57.23,9,273,5,68,Needs_Maintenance
+AST0655,Support Equipment,4,10687,75.26,8,699,1,66,Ready
+AST0656,Generator,6,14975,40.78,1,535,7,37,Unavailable
+AST0657,Generator,19,871,57.9,11,391,5,81,Needs_Maintenance
+AST0658,Transport Vehicle,6,5625,44.17,7,693,3,62,Needs_Maintenance
+AST0659,Generator,2,14511,48.99,8,327,0,71,Ready
+AST0660,Communication Unit,18,8870,71.27,11,108,6,56,Unavailable
+AST0661,Support Equipment,13,11193,81.72,9,162,3,37,Needs_Maintenance
+AST0662,Transport Vehicle,9,13903,28.5,8,452,0,52,Ready
+AST0663,Generator,19,293,64.42,9,206,4,93,Ready
+AST0664,Communication Unit,13,2107,60.75,15,590,7,49,Unavailable
+AST0665,Communication Unit,11,1285,28.29,8,16,4,45,Ready
+AST0666,Generator,1,2494,34.83,1,327,0,46,Ready
+AST0667,Support Equipment,7,11290,41.77,15,608,3,48,Needs_Maintenance
+AST0668,Generator,15,13772,31.69,3,659,0,37,Needs_Maintenance
+AST0669,Transport Vehicle,1,10084,37.06,6,2,5,67,Ready
+AST0670,Generator,12,9402,38.73,11,10,1,67,Ready
+AST0671,Communication Unit,7,4105,43.5,1,434,6,82,Needs_Maintenance
+AST0672,Generator,15,7529,72.46,0,125,4,60,Needs_Maintenance
+AST0673,Support Equipment,19,2361,60.03,2,81,6,73,Needs_Maintenance
+AST0674,Power System,1,3836,89.04,11,485,1,89,Ready
+AST0675,Generator,17,12085,49.03,3,652,5,46,Unavailable
+AST0676,Support Equipment,17,10228,72.77,7,150,5,68,Needs_Maintenance
+AST0677,Support Equipment,3,6816,81.0,5,340,4,71,Ready
+AST0678,Communication Unit,12,4975,67.53,10,129,4,77,Ready
+AST0679,Support Equipment,6,12649,48.83,1,438,5,41,Needs_Maintenance
+AST0680,Support Equipment,11,9021,72.75,14,501,2,47,Needs_Maintenance
+AST0681,Support Equipment,3,4478,34.26,8,58,6,35,Ready
+AST0682,Support Equipment,8,7915,42.93,13,198,7,72,Needs_Maintenance
+AST0683,Transport Vehicle,14,13878,58.27,1,211,1,64,Ready
+AST0684,Transport Vehicle,14,3551,60.28,12,45,6,83,Ready
+AST0685,Communication Unit,10,12749,21.55,14,97,1,91,Ready
+AST0686,Generator,2,7716,86.16,11,279,2,98,Ready
+AST0687,Support Equipment,14,12828,68.76,4,535,7,45,Unavailable
+AST0688,Generator,9,10432,54.7,11,410,3,37,Needs_Maintenance
+AST0689,Generator,3,9936,85.32,3,461,1,60,Ready
+AST0690,Communication Unit,8,2900,50.74,12,391,6,39,Needs_Maintenance
+AST0691,Support Equipment,16,13254,88.63,6,44,0,85,Ready
+AST0692,Support Equipment,2,13835,55.86,7,27,7,99,Ready
+AST0693,Power System,6,8433,28.0,4,97,5,49,Ready
+AST0694,Generator,12,5510,73.54,9,548,5,34,Unavailable
+AST0695,Generator,5,1555,67.52,13,621,2,52,Ready
+AST0696,Transport Vehicle,2,6992,74.11,13,567,1,38,Ready
+AST0697,Power System,16,14263,86.6,4,704,3,87,Unavailable
+AST0698,Transport Vehicle,5,14235,74.35,1,219,1,88,Ready
+AST0699,Transport Vehicle,15,5908,62.79,7,185,5,83,Needs_Maintenance
+AST0700,Transport Vehicle,12,6896,80.01,13,69,4,75,Ready
+AST0701,Communication Unit,4,4896,67.13,1,130,0,51,Ready
+AST0702,Communication Unit,15,5193,48.57,15,567,7,93,Needs_Maintenance
+AST0703,Transport Vehicle,11,10388,81.99,9,609,2,37,Needs_Maintenance
+AST0704,Power System,16,1425,35.53,11,599,4,49,Needs_Maintenance
+AST0705,Generator,6,5076,70.02,5,631,6,80,Needs_Maintenance
+AST0706,Power System,14,9505,81.71,7,720,3,68,Unavailable
+AST0707,Support Equipment,18,1259,71.19,5,334,4,66,Needs_Maintenance
+AST0708,Communication Unit,12,4750,68.81,3,154,6,79,Needs_Maintenance
+AST0709,Generator,11,12791,72.68,12,547,4,63,Needs_Maintenance
+AST0710,Generator,13,5087,52.55,3,79,3,62,Ready
+AST0711,Support Equipment,11,4797,81.19,5,579,7,60,Unavailable
+AST0712,Support Equipment,16,14218,34.24,13,413,4,83,Needs_Maintenance
+AST0713,Transport Vehicle,15,440,28.92,14,546,2,73,Ready
+AST0714,Communication Unit,15,3928,39.99,15,609,5,63,Needs_Maintenance
+AST0715,Communication Unit,4,2068,57.21,12,169,1,100,Ready
+AST0716,Power System,11,803,55.74,3,681,4,91,Ready
+AST0717,Transport Vehicle,19,12705,77.44,7,663,2,52,Unavailable
+AST0718,Transport Vehicle,15,5582,48.32,8,583,1,75,Ready
+AST0719,Transport Vehicle,4,10721,53.9,15,515,7,85,Needs_Maintenance
+AST0720,Transport Vehicle,13,6476,20.94,0,314,6,36,Needs_Maintenance
+AST0721,Communication Unit,19,1900,48.68,12,32,1,90,Ready
+AST0722,Communication Unit,2,5563,65.34,3,287,6,32,Needs_Maintenance
+AST0723,Transport Vehicle,14,13960,21.09,3,594,4,67,Needs_Maintenance
+AST0724,Power System,4,5012,39.66,1,43,2,63,Ready
+AST0725,Generator,16,4748,34.56,5,617,5,73,Needs_Maintenance
+AST0726,Generator,20,955,22.94,2,1,4,59,Ready
+AST0727,Power System,14,10104,53.55,6,573,6,46,Unavailable
+AST0728,Transport Vehicle,15,2966,32.72,15,270,3,88,Ready
+AST0729,Communication Unit,3,11934,72.02,12,180,1,39,Ready
+AST0730,Generator,8,282,79.35,10,518,4,47,Needs_Maintenance
+AST0731,Support Equipment,16,3212,58.19,15,103,6,74,Needs_Maintenance
+AST0732,Support Equipment,10,5770,88.72,10,10,7,88,Needs_Maintenance
+AST0733,Power System,4,4592,51.53,4,583,1,91,Ready
+AST0734,Transport Vehicle,18,5923,55.94,3,90,7,88,Needs_Maintenance
+AST0735,Generator,2,1617,89.25,4,226,6,78,Ready
+AST0736,Transport Vehicle,17,5102,36.21,7,670,2,92,Ready
+AST0737,Generator,13,1456,85.98,2,126,0,61,Ready
+AST0738,Power System,4,10466,23.0,13,209,7,39,Needs_Maintenance
+AST0739,Power System,11,3729,51.25,6,97,4,40,Ready
+AST0740,Support Equipment,7,3728,24.9,14,74,5,99,Ready
+AST0741,Transport Vehicle,12,12388,71.05,13,627,4,91,Needs_Maintenance
+AST0742,Support Equipment,10,11531,62.59,5,191,1,76,Ready
+AST0743,Transport Vehicle,7,11983,69.46,11,682,2,63,Needs_Maintenance
+AST0744,Support Equipment,13,8310,46.21,15,716,6,46,Unavailable
+AST0745,Communication Unit,7,11695,45.86,0,56,3,83,Ready
+AST0746,Communication Unit,17,12971,23.17,12,720,5,69,Unavailable
+AST0747,Communication Unit,10,12843,44.5,6,553,2,48,Needs_Maintenance
+AST0748,Communication Unit,10,11296,85.05,13,32,7,96,Needs_Maintenance
+AST0749,Generator,4,6232,46.55,12,527,7,82,Needs_Maintenance
+AST0750,Communication Unit,20,9424,78.2,6,574,4,93,Needs_Maintenance
+AST0751,Power System,4,11631,78.96,13,667,3,76,Needs_Maintenance
+AST0752,Power System,7,6688,46.13,15,284,2,35,Ready
+AST0753,Generator,1,3411,64.24,14,721,0,45,Ready
+AST0754,Communication Unit,12,6148,26.68,11,494,5,47,Needs_Maintenance
+AST0755,Communication Unit,13,11664,27.26,0,187,1,81,Ready
+AST0756,Communication Unit,10,6346,23.41,8,498,2,77,Ready
+AST0757,Support Equipment,15,1087,60.67,5,442,2,72,Ready
+AST0758,Transport Vehicle,13,3421,49.82,14,130,0,68,Ready
+AST0759,Support Equipment,9,4715,58.36,11,639,4,78,Needs_Maintenance
+AST0760,Transport Vehicle,9,13246,56.48,1,292,6,41,Unavailable
+AST0761,Communication Unit,15,8465,44.51,4,114,6,39,Needs_Maintenance
+AST0762,Communication Unit,10,13754,67.42,12,199,5,100,Ready
+AST0763,Support Equipment,10,3841,73.1,10,13,5,84,Ready
+AST0764,Support Equipment,8,3152,21.02,3,271,1,30,Ready
+AST0765,Transport Vehicle,16,6674,34.51,6,601,2,78,Ready
+AST0766,Power System,17,826,69.93,7,215,3,65,Ready
+AST0767,Transport Vehicle,5,3860,47.06,15,444,2,50,Ready
+AST0768,Support Equipment,4,5906,66.37,10,512,6,66,Needs_Maintenance
+AST0769,Support Equipment,18,1975,44.29,13,447,1,53,Ready
+AST0770,Generator,19,7093,47.35,14,715,2,84,Needs_Maintenance
+AST0771,Support Equipment,4,14069,31.11,10,74,0,54,Ready
+AST0772,Generator,7,4133,38.08,0,537,6,36,Needs_Maintenance
+AST0773,Power System,10,5543,62.38,4,101,2,100,Ready
+AST0774,Transport Vehicle,18,1089,50.32,14,176,2,100,Ready
+AST0775,Transport Vehicle,19,3844,74.2,2,427,6,53,Unavailable
+AST0776,Generator,4,10978,79.68,0,117,3,40,Ready
+AST0777,Transport Vehicle,10,8711,57.92,11,166,6,41,Needs_Maintenance
+AST0778,Support Equipment,1,693,73.08,2,41,0,64,Ready
+AST0779,Communication Unit,18,14920,41.48,13,429,0,92,Ready
+AST0780,Generator,5,1874,49.05,5,344,2,97,Ready
+AST0781,Transport Vehicle,15,10751,69.89,13,424,5,86,Needs_Maintenance
+AST0782,Generator,17,1035,47.03,6,366,3,42,Needs_Maintenance
+AST0783,Generator,3,13495,61.2,15,120,2,52,Ready
+AST0784,Communication Unit,12,13524,32.98,7,609,6,68,Unavailable
+AST0785,Support Equipment,2,3908,61.98,12,657,2,41,Ready
+AST0786,Generator,1,431,80.31,10,728,1,63,Ready
+AST0787,Transport Vehicle,17,11741,80.8,3,229,1,100,Ready
+AST0788,Power System,16,8022,70.7,2,130,5,60,Needs_Maintenance
+AST0789,Generator,5,2802,72.2,4,352,3,91,Ready
+AST0790,Generator,15,14476,59.05,8,318,4,42,Unavailable
+AST0791,Communication Unit,3,12298,60.93,12,649,7,60,Unavailable
+AST0792,Support Equipment,7,5989,29.36,5,337,1,31,Ready
+AST0793,Power System,11,5154,51.07,14,273,4,44,Needs_Maintenance
+AST0794,Transport Vehicle,10,3968,51.55,8,117,0,86,Ready
+AST0795,Power System,9,4300,87.09,14,368,1,63,Ready
+AST0796,Transport Vehicle,14,301,50.18,5,94,1,97,Ready
+AST0797,Support Equipment,13,2597,58.45,1,168,3,58,Ready
+AST0798,Transport Vehicle,2,1942,57.33,12,715,5,95,Ready
+AST0799,Communication Unit,3,10158,64.57,4,341,4,45,Needs_Maintenance
+AST0800,Communication Unit,7,10288,72.38,11,661,6,68,Unavailable
+AST0801,Communication Unit,18,13677,35.75,10,695,1,66,Needs_Maintenance
+AST0802,Communication Unit,3,9201,57.01,8,152,1,50,Ready
+AST0803,Power System,10,12597,77.81,7,586,3,73,Needs_Maintenance
+AST0804,Support Equipment,7,4758,52.42,6,274,3,48,Ready
+AST0805,Transport Vehicle,9,11481,39.49,0,554,5,100,Needs_Maintenance
+AST0806,Transport Vehicle,17,7644,65.83,3,496,4,37,Unavailable
+AST0807,Communication Unit,11,7818,77.66,11,724,0,95,Ready
+AST0808,Communication Unit,7,13951,24.42,6,101,6,70,Needs_Maintenance
+AST0809,Generator,14,870,74.38,15,557,5,99,Needs_Maintenance
+AST0810,Support Equipment,19,3255,77.52,10,82,7,90,Needs_Maintenance
+AST0811,Power System,4,10793,52.31,6,529,0,55,Ready
+AST0812,Transport Vehicle,6,11006,88.83,14,73,2,100,Ready
+AST0813,Generator,10,13016,75.07,5,14,1,99,Ready
+AST0814,Generator,7,11877,74.16,7,433,4,58,Needs_Maintenance
+AST0815,Transport Vehicle,13,1728,72.35,10,157,5,95,Ready
+AST0816,Power System,14,14089,30.54,12,132,1,48,Ready
+AST0817,Generator,4,486,35.21,5,338,4,97,Ready
+AST0818,Generator,8,6131,52.48,9,404,4,87,Ready
+AST0819,Support Equipment,5,11713,38.48,15,376,4,99,Ready
+AST0820,Power System,1,6539,49.07,2,559,1,86,Ready
+AST0821,Generator,4,6501,82.19,3,107,5,66,Ready
+AST0822,Power System,3,13492,77.7,13,620,6,90,Needs_Maintenance
+AST0823,Transport Vehicle,9,4108,64.1,2,265,3,59,Ready
+AST0824,Communication Unit,8,12385,80.07,0,205,1,100,Ready
+AST0825,Generator,1,12655,74.86,14,79,7,54,Needs_Maintenance
+AST0826,Support Equipment,6,2566,50.03,9,155,4,94,Ready
+AST0827,Transport Vehicle,9,2382,34.07,4,247,5,35,Needs_Maintenance
+AST0828,Power System,7,1956,55.99,14,531,6,47,Needs_Maintenance
+AST0829,Transport Vehicle,4,8080,71.54,0,538,2,39,Needs_Maintenance
+AST0830,Generator,13,2098,50.55,0,729,7,40,Unavailable
+AST0831,Power System,17,5576,66.67,1,154,0,94,Ready
+AST0832,Communication Unit,2,9528,26.6,12,154,7,94,Ready
+AST0833,Transport Vehicle,5,4769,72.36,3,686,4,81,Needs_Maintenance
+AST0834,Generator,12,12436,76.89,5,92,2,96,Ready
+AST0835,Support Equipment,8,9442,69.48,7,433,3,60,Needs_Maintenance
+AST0836,Power System,6,4418,87.71,12,338,6,46,Needs_Maintenance
+AST0837,Transport Vehicle,8,7164,77.87,15,480,6,84,Needs_Maintenance
+AST0838,Transport Vehicle,18,7546,83.22,2,693,4,65,Unavailable
+AST0839,Communication Unit,3,1531,85.35,0,131,7,55,Needs_Maintenance
+AST0840,Communication Unit,12,5724,76.09,2,450,7,82,Unavailable
+AST0841,Support Equipment,3,7561,67.2,11,273,6,46,Needs_Maintenance
+AST0842,Support Equipment,6,1919,20.4,2,588,2,54,Ready
+AST0843,Generator,2,10616,52.61,4,177,4,31,Needs_Maintenance
+AST0844,Generator,12,13849,59.98,10,696,1,34,Needs_Maintenance
+AST0845,Support Equipment,2,1230,41.28,11,643,5,33,Needs_Maintenance
+AST0846,Support Equipment,6,14069,42.27,11,49,2,65,Ready
+AST0847,Power System,17,6663,87.28,3,567,5,35,Unavailable
+AST0848,Communication Unit,3,2758,82.42,12,666,1,50,Ready
+AST0849,Generator,2,3600,79.44,3,355,1,55,Ready
+AST0850,Communication Unit,20,8666,48.42,8,712,5,84,Unavailable
+AST0851,Communication Unit,8,2220,20.96,6,308,2,68,Ready
+AST0852,Support Equipment,12,4120,25.62,3,630,5,62,Needs_Maintenance
+AST0853,Power System,4,10313,41.85,2,46,5,43,Ready
+AST0854,Transport Vehicle,5,11997,21.1,5,302,0,85,Ready
+AST0855,Power System,13,13441,21.2,2,408,2,50,Needs_Maintenance
+AST0856,Power System,15,3359,84.16,5,189,7,75,Needs_Maintenance
+AST0857,Communication Unit,16,11727,69.43,10,129,7,45,Unavailable
+AST0858,Power System,10,10181,41.63,12,561,0,45,Ready
+AST0859,Generator,16,1923,29.29,10,537,4,58,Needs_Maintenance
+AST0860,Communication Unit,12,1574,55.81,12,266,6,37,Needs_Maintenance
+AST0861,Generator,17,2342,20.37,12,118,7,32,Needs_Maintenance
+AST0862,Transport Vehicle,16,13567,85.69,11,464,5,48,Unavailable
+AST0863,Communication Unit,12,3343,49.04,8,144,4,95,Ready
+AST0864,Transport Vehicle,8,7090,48.16,5,442,7,51,Unavailable
+AST0865,Communication Unit,20,5260,47.34,11,200,2,75,Ready
+AST0866,Support Equipment,3,3234,24.85,3,157,5,42,Ready
+AST0867,Power System,16,2170,64.68,14,487,6,62,Unavailable
+AST0868,Support Equipment,13,459,71.31,4,134,4,34,Needs_Maintenance
+AST0869,Transport Vehicle,19,14995,67.33,12,148,7,56,Unavailable
+AST0870,Power System,8,10333,29.69,5,336,7,53,Needs_Maintenance
+AST0871,Communication Unit,5,1241,60.52,10,71,3,96,Ready
+AST0872,Power System,20,1735,59.86,2,233,7,92,Needs_Maintenance
+AST0873,Generator,8,13791,80.79,7,334,1,77,Ready
+AST0874,Power System,12,4100,46.54,3,666,5,92,Needs_Maintenance
+AST0875,Generator,1,10235,46.0,7,90,6,41,Needs_Maintenance
+AST0876,Power System,20,13066,63.3,9,334,1,57,Needs_Maintenance
+AST0877,Generator,6,3461,64.32,9,199,0,73,Ready
+AST0878,Transport Vehicle,18,6683,52.85,15,161,4,72,Needs_Maintenance
+AST0879,Support Equipment,8,7935,51.01,2,538,7,46,Unavailable
+AST0880,Communication Unit,7,11272,54.59,9,121,0,69,Ready
+AST0881,Power System,1,106,80.27,6,301,6,78,Ready
+AST0882,Support Equipment,16,3367,52.28,10,724,5,86,Needs_Maintenance
+AST0883,Communication Unit,12,6664,85.8,12,575,1,93,Ready
+AST0884,Communication Unit,6,9883,55.28,11,436,1,86,Ready
+AST0885,Generator,20,5028,86.44,8,68,4,99,Ready
+AST0886,Transport Vehicle,2,11556,78.3,3,459,5,72,Needs_Maintenance
+AST0887,Transport Vehicle,14,2706,45.37,7,514,7,52,Unavailable
+AST0888,Support Equipment,4,11511,80.45,2,398,3,56,Needs_Maintenance
+AST0889,Transport Vehicle,1,6006,27.7,15,620,3,87,Ready
+AST0890,Power System,18,3373,84.75,6,286,4,66,Needs_Maintenance
+AST0891,Transport Vehicle,13,7711,64.22,2,561,5,35,Unavailable
+AST0892,Support Equipment,2,1013,23.81,11,140,4,94,Ready
+AST0893,Transport Vehicle,9,2111,65.1,14,730,5,35,Unavailable
+AST0894,Power System,2,1542,88.2,14,556,6,79,Needs_Maintenance
+AST0895,Generator,9,5646,24.89,6,590,6,51,Needs_Maintenance
+AST0896,Support Equipment,1,11346,58.83,13,728,0,54,Ready
+AST0897,Generator,11,13890,72.35,10,610,7,80,Unavailable
+AST0898,Generator,3,11838,76.72,9,282,4,77,Ready
+AST0899,Generator,20,12513,48.97,9,661,7,99,Unavailable
+AST0900,Communication Unit,4,14830,34.29,10,578,5,94,Needs_Maintenance
+AST0901,Communication Unit,18,13204,22.96,10,457,3,89,Needs_Maintenance
+AST0902,Generator,6,11220,60.58,5,87,7,75,Needs_Maintenance
+AST0903,Support Equipment,3,1929,51.7,1,79,5,65,Ready
+AST0904,Power System,11,8867,86.41,10,205,6,87,Needs_Maintenance
+AST0905,Power System,15,6568,24.24,2,337,5,67,Needs_Maintenance
+AST0906,Transport Vehicle,5,13803,67.98,15,254,4,40,Needs_Maintenance
+AST0907,Support Equipment,20,1029,21.75,5,304,0,41,Ready
+AST0908,Communication Unit,10,12051,32.0,13,380,0,71,Ready
+AST0909,Generator,12,3799,51.75,3,130,0,68,Ready
+AST0910,Transport Vehicle,15,9755,51.84,5,596,0,100,Ready
+AST0911,Power System,17,11567,68.0,0,276,6,40,Unavailable
+AST0912,Communication Unit,10,13220,83.71,9,699,2,65,Needs_Maintenance
+AST0913,Communication Unit,6,1154,64.73,11,558,7,81,Needs_Maintenance
+AST0914,Generator,18,5844,86.75,0,183,4,60,Needs_Maintenance
+AST0915,Power System,13,2000,81.71,2,268,1,62,Ready
+AST0916,Support Equipment,3,9749,60.91,7,322,4,42,Needs_Maintenance
+AST0917,Communication Unit,10,7080,78.37,7,512,2,47,Needs_Maintenance
+AST0918,Generator,14,7169,64.98,10,612,0,70,Ready
+AST0919,Support Equipment,6,9691,25.5,3,78,2,87,Ready
+AST0920,Power System,3,3515,71.84,5,339,3,85,Ready
+AST0921,Communication Unit,16,542,26.64,14,674,3,53,Needs_Maintenance
+AST0922,Support Equipment,7,11942,61.59,7,556,7,60,Unavailable
+AST0923,Support Equipment,20,6318,69.18,6,509,6,84,Unavailable
+AST0924,Support Equipment,14,4752,24.66,10,238,4,39,Needs_Maintenance
+AST0925,Communication Unit,9,8039,36.16,6,134,4,89,Ready
+AST0926,Communication Unit,15,7933,84.1,12,192,1,31,Needs_Maintenance
+AST0927,Transport Vehicle,3,9470,63.14,3,356,6,44,Needs_Maintenance
+AST0928,Power System,2,7697,37.24,8,278,1,32,Ready
+AST0929,Generator,2,14425,68.35,11,18,3,72,Ready
+AST0930,Support Equipment,3,4558,61.77,9,524,0,60,Ready
+AST0931,Transport Vehicle,18,6691,55.11,5,180,2,99,Ready
+AST0932,Generator,14,9549,88.33,13,123,1,96,Ready
+AST0933,Transport Vehicle,20,11926,67.84,11,246,5,85,Needs_Maintenance
+AST0934,Communication Unit,18,10133,46.28,10,373,1,92,Ready
+AST0935,Support Equipment,10,2409,76.01,2,51,0,44,Ready
+AST0936,Generator,2,14238,81.92,4,71,0,39,Ready
+AST0937,Generator,1,6368,28.77,4,480,4,67,Ready
+AST0938,Generator,4,1010,34.04,13,560,2,76,Ready
+AST0939,Generator,14,4440,35.14,4,19,0,86,Ready
+AST0940,Generator,1,12929,68.38,7,84,6,79,Ready
+AST0941,Transport Vehicle,14,4109,62.21,15,155,1,100,Ready
+AST0942,Support Equipment,16,6728,63.33,8,565,1,44,Needs_Maintenance
+AST0943,Communication Unit,14,2269,85.85,12,619,3,47,Needs_Maintenance
+AST0944,Communication Unit,20,2272,74.31,8,357,0,31,Needs_Maintenance
+AST0945,Communication Unit,3,5768,28.96,12,647,5,72,Needs_Maintenance
+AST0946,Communication Unit,3,6413,44.33,5,443,4,55,Ready
+AST0947,Transport Vehicle,9,8415,50.48,5,69,2,100,Ready
+AST0948,Power System,6,8136,47.72,8,523,5,67,Needs_Maintenance
+AST0949,Support Equipment,13,11450,66.85,3,143,4,71,Needs_Maintenance
+AST0950,Generator,2,6889,82.43,5,192,1,34,Ready
+AST0951,Power System,8,14119,41.42,3,387,5,40,Needs_Maintenance
+AST0952,Communication Unit,2,885,58.63,10,378,4,94,Ready
+AST0953,Power System,4,6239,75.26,15,581,1,63,Ready
+AST0954,Support Equipment,15,6444,49.14,0,535,1,30,Needs_Maintenance
+AST0955,Generator,4,2516,31.77,6,693,1,31,Ready
+AST0956,Generator,13,9088,53.25,13,293,1,49,Ready
+AST0957,Support Equipment,12,12464,23.87,9,9,6,90,Ready
+AST0958,Support Equipment,13,4254,85.97,10,271,1,50,Ready
+AST0959,Communication Unit,14,14866,25.24,11,387,3,97,Ready
+AST0960,Generator,20,5719,50.69,5,93,5,41,Needs_Maintenance
+AST0961,Power System,18,2036,57.09,8,529,4,51,Needs_Maintenance
+AST0962,Transport Vehicle,6,10448,88.97,6,154,3,49,Needs_Maintenance
+AST0963,Transport Vehicle,11,3907,31.62,12,405,6,30,Needs_Maintenance
+AST0964,Support Equipment,2,7251,28.01,6,149,7,59,Ready
+AST0965,Communication Unit,19,9593,20.61,1,267,7,53,Unavailable
+AST0966,Transport Vehicle,19,12455,30.89,11,422,3,43,Needs_Maintenance
+AST0967,Generator,5,11432,34.51,10,618,0,65,Ready
+AST0968,Support Equipment,19,3336,64.14,14,472,0,98,Ready
+AST0969,Power System,2,2452,35.38,8,547,0,53,Ready
+AST0970,Support Equipment,10,2032,21.44,9,631,2,89,Ready
+AST0971,Power System,2,11013,77.86,8,526,0,84,Ready
+AST0972,Support Equipment,11,8656,45.59,5,503,4,53,Needs_Maintenance
+AST0973,Support Equipment,18,5016,44.76,12,14,3,53,Ready
+AST0974,Support Equipment,15,5598,41.17,2,652,4,83,Needs_Maintenance
+AST0975,Power System,9,10682,88.28,0,364,5,55,Unavailable
+AST0976,Power System,19,1046,31.91,3,119,0,95,Ready
+AST0977,Support Equipment,9,13965,82.88,13,238,6,67,Needs_Maintenance
+AST0978,Transport Vehicle,3,9669,74.38,13,546,2,94,Ready
+AST0979,Communication Unit,9,1539,25.35,2,169,5,80,Ready
+AST0980,Communication Unit,14,11472,89.07,13,522,6,64,Unavailable
+AST0981,Communication Unit,19,7830,39.0,11,634,2,72,Needs_Maintenance
+AST0982,Power System,7,4957,26.9,0,657,7,58,Unavailable
+AST0983,Power System,16,440,78.05,2,516,5,66,Needs_Maintenance
+AST0984,Transport Vehicle,16,11281,69.47,15,397,7,87,Unavailable
+AST0985,Communication Unit,1,482,63.21,13,106,3,83,Ready
+AST0986,Communication Unit,4,13391,30.92,13,85,4,68,Ready
+AST0987,Support Equipment,4,9848,53.49,3,214,1,71,Ready
+AST0988,Power System,7,8591,74.64,12,121,4,57,Ready
+AST0989,Communication Unit,8,238,41.25,12,132,0,58,Ready
+AST0990,Transport Vehicle,17,458,41.82,14,197,7,72,Needs_Maintenance
+AST0991,Transport Vehicle,5,5031,20.22,13,19,6,32,Ready
+AST0992,Communication Unit,7,9814,32.2,7,642,1,39,Ready
+AST0993,Power System,20,3556,81.28,8,12,2,88,Ready
+AST0994,Transport Vehicle,20,1727,50.92,2,81,7,43,Unavailable
+AST0995,Support Equipment,4,14370,88.9,5,330,3,76,Ready
+AST0996,Transport Vehicle,6,9595,47.7,9,392,3,71,Ready
+AST0997,Generator,7,6726,70.06,10,637,7,61,Unavailable
+AST0998,Generator,18,5104,39.73,14,307,7,61,Unavailable
+AST0999,Power System,5,9426,45.47,4,267,7,71,Needs_Maintenance
+AST1000,Communication Unit,20,10478,33.35,15,447,2,61,Needs_Maintenance
+AST1001,Power System,3,13383,44.29,5,441,0,55,Ready
+AST1002,Power System,7,14870,58.31,3,652,2,30,Needs_Maintenance
+AST1003,Power System,14,6752,89.42,9,2,5,85,Needs_Maintenance
+AST1004,Power System,7,6516,66.49,5,520,6,31,Unavailable
+AST1005,Support Equipment,5,3270,33.95,15,651,7,59,Needs_Maintenance
+AST1006,Support Equipment,5,3935,23.15,6,636,6,100,Ready
+AST1007,Transport Vehicle,2,8117,28.84,8,309,0,81,Ready
+AST1008,Generator,6,2251,59.38,9,522,1,38,Ready
+AST1009,Power System,15,9529,73.56,6,469,2,51,Needs_Maintenance
+AST1010,Transport Vehicle,10,14172,85.83,5,212,0,63,Ready
+AST1011,Generator,7,12027,21.11,0,112,6,78,Ready
+AST1012,Communication Unit,5,7005,56.59,1,8,1,30,Ready
+AST1013,Support Equipment,1,2934,52.96,0,477,2,82,Ready
+AST1014,Generator,13,12552,65.92,8,460,3,69,Needs_Maintenance
+AST1015,Communication Unit,18,9290,59.17,9,253,2,74,Ready
+AST1016,Generator,13,2667,68.09,9,526,4,97,Ready
+AST1017,Support Equipment,18,1407,66.07,8,438,2,38,Needs_Maintenance
+AST1018,Support Equipment,5,14952,28.19,6,661,4,51,Needs_Maintenance
+AST1019,Transport Vehicle,13,8948,75.98,15,236,1,47,Ready
+AST1020,Power System,4,2760,28.63,12,306,2,72,Ready
+AST1021,Generator,17,10503,68.9,1,478,1,68,Needs_Maintenance
+AST1022,Generator,3,10201,49.13,5,679,1,35,Needs_Maintenance
+AST1023,Communication Unit,17,3830,55.97,10,20,6,77,Needs_Maintenance
+AST1024,Support Equipment,11,10338,83.23,3,216,0,36,Ready
+AST1025,Generator,20,6307,82.29,0,135,1,98,Ready
+AST1026,Support Equipment,4,3262,77.25,0,129,1,45,Ready
+AST1027,Generator,2,1240,55.71,11,410,6,30,Needs_Maintenance
+AST1028,Transport Vehicle,20,14277,71.54,4,422,6,66,Unavailable
+AST1029,Power System,16,8558,55.9,11,294,2,66,Ready
+AST1030,Generator,18,10137,80.87,1,246,6,93,Needs_Maintenance
+AST1031,Support Equipment,8,1808,48.19,3,701,2,91,Ready
+AST1032,Transport Vehicle,3,3730,87.92,0,556,3,90,Ready
+AST1033,Generator,9,3311,85.26,3,86,6,62,Needs_Maintenance
+AST1034,Communication Unit,20,10585,71.91,10,556,0,95,Ready
+AST1035,Power System,6,12024,39.56,5,375,1,59,Ready
+AST1036,Generator,10,12121,29.22,9,446,0,49,Ready
+AST1037,Transport Vehicle,10,6638,79.83,3,378,4,89,Ready
+AST1038,Communication Unit,13,9802,31.57,0,390,7,53,Unavailable
+AST1039,Transport Vehicle,17,575,79.8,6,657,6,33,Unavailable
+AST1040,Transport Vehicle,9,7784,54.35,13,51,1,66,Ready
+AST1041,Communication Unit,17,9268,48.46,1,242,0,33,Ready
+AST1042,Transport Vehicle,9,1307,83.22,8,294,6,47,Needs_Maintenance
+AST1043,Communication Unit,9,13431,62.27,12,563,6,95,Needs_Maintenance
+AST1044,Generator,1,2060,60.36,2,266,7,77,Ready
+AST1045,Communication Unit,2,657,59.11,7,120,3,62,Ready
+AST1046,Communication Unit,16,13405,45.98,12,712,3,87,Needs_Maintenance
+AST1047,Power System,1,13993,75.0,7,248,1,57,Ready
+AST1048,Communication Unit,10,982,37.7,2,70,4,64,Ready
+AST1049,Communication Unit,18,10486,85.72,3,57,3,39,Needs_Maintenance
+AST1050,Generator,8,4861,82.58,1,382,7,94,Needs_Maintenance
+AST1051,Power System,11,10959,43.62,3,39,3,71,Ready
+AST1052,Support Equipment,2,5967,71.06,10,443,4,38,Needs_Maintenance
+AST1053,Generator,8,7063,60.13,10,18,0,89,Ready
+AST1054,Generator,8,13251,43.64,10,352,3,44,Needs_Maintenance
+AST1055,Support Equipment,17,12969,89.2,15,298,7,86,Unavailable
+AST1056,Communication Unit,15,7266,21.77,13,283,2,98,Ready
+AST1057,Transport Vehicle,17,13082,37.69,8,586,7,51,Unavailable
+AST1058,Power System,13,8029,56.41,1,110,5,93,Ready
+AST1059,Transport Vehicle,19,5447,56.54,11,180,5,70,Needs_Maintenance
+AST1060,Support Equipment,5,7369,61.23,11,544,3,100,Ready
+AST1061,Generator,12,9902,72.62,12,25,0,85,Ready
+AST1062,Generator,1,11780,63.64,15,57,6,52,Needs_Maintenance
+AST1063,Power System,5,8225,62.02,2,180,0,54,Ready
+AST1064,Generator,8,13627,23.75,14,232,7,35,Unavailable
+AST1065,Generator,13,2554,46.36,10,343,1,63,Ready
+AST1066,Power System,8,4594,36.24,10,477,2,92,Ready
+AST1067,Power System,11,2046,38.58,14,576,0,38,Ready
+AST1068,Support Equipment,1,13102,58.8,3,455,4,89,Ready
+AST1069,Generator,13,13091,33.97,4,232,7,78,Needs_Maintenance
+AST1070,Generator,19,2908,40.58,0,289,2,80,Ready
+AST1071,Support Equipment,3,6742,36.6,6,213,5,89,Ready
+AST1072,Communication Unit,17,3925,86.4,15,258,7,99,Needs_Maintenance
+AST1073,Communication Unit,5,3636,86.13,13,530,2,66,Ready
+AST1074,Communication Unit,20,14102,62.7,9,687,4,60,Unavailable
+AST1075,Support Equipment,8,6168,84.72,15,229,3,70,Ready
+AST1076,Generator,14,3902,75.01,6,226,4,91,Ready
+AST1077,Support Equipment,4,12469,61.3,8,596,4,87,Needs_Maintenance
+AST1078,Support Equipment,11,4799,20.45,3,435,3,43,Ready
+AST1079,Communication Unit,20,2070,74.08,13,402,3,65,Needs_Maintenance
+AST1080,Transport Vehicle,15,5906,69.17,13,622,3,65,Needs_Maintenance
+AST1081,Generator,19,6242,63.07,5,88,3,37,Needs_Maintenance
+AST1082,Communication Unit,7,12114,73.23,10,584,3,55,Needs_Maintenance
+AST1083,Transport Vehicle,19,2919,55.9,1,542,4,65,Needs_Maintenance
+AST1084,Transport Vehicle,19,9194,69.29,11,684,1,77,Needs_Maintenance
+AST1085,Power System,11,464,85.46,11,309,1,57,Ready
+AST1086,Generator,5,4358,46.31,13,343,7,97,Ready
+AST1087,Transport Vehicle,5,3219,69.57,3,436,0,91,Ready
+AST1088,Communication Unit,8,10850,53.3,1,177,1,80,Ready
+AST1089,Power System,10,1963,67.21,9,139,5,71,Ready
+AST1090,Generator,6,215,73.4,4,194,1,58,Ready
+AST1091,Support Equipment,15,7184,23.18,14,186,4,39,Needs_Maintenance
+AST1092,Communication Unit,16,8116,65.26,6,218,3,68,Needs_Maintenance
+AST1093,Transport Vehicle,17,2484,35.87,12,164,7,30,Unavailable
+AST1094,Transport Vehicle,8,13268,66.9,0,161,3,68,Ready
+AST1095,Communication Unit,8,4035,52.78,14,525,6,50,Needs_Maintenance
+AST1096,Transport Vehicle,9,13227,74.15,9,601,6,94,Unavailable
+AST1097,Power System,2,14582,28.64,9,42,6,44,Needs_Maintenance
+AST1098,Generator,15,7842,63.84,6,210,4,33,Needs_Maintenance
+AST1099,Power System,18,5542,39.49,9,275,5,89,Needs_Maintenance
+AST1100,Transport Vehicle,3,2590,79.71,12,279,1,90,Ready
+AST1101,Support Equipment,17,7080,84.99,5,251,4,49,Needs_Maintenance
+AST1102,Generator,4,13424,89.75,5,310,0,39,Ready
+AST1103,Generator,4,9234,75.72,11,720,7,63,Unavailable
+AST1104,Communication Unit,14,7761,72.76,7,140,3,77,Ready
+AST1105,Communication Unit,9,1824,35.09,7,546,6,62,Needs_Maintenance
+AST1106,Support Equipment,9,10626,43.52,5,530,2,90,Ready
+AST1107,Generator,18,8282,52.6,2,57,0,39,Ready
+AST1108,Support Equipment,10,2867,74.14,4,112,6,83,Ready
+AST1109,Communication Unit,4,1237,84.05,1,5,5,94,Ready
+AST1110,Communication Unit,12,10819,33.24,14,410,0,30,Ready
+AST1111,Generator,8,4217,84.57,13,414,4,34,Needs_Maintenance
+AST1112,Power System,2,3520,68.69,4,182,1,44,Ready
+AST1113,Transport Vehicle,13,5945,62.75,13,13,3,57,Ready
+AST1114,Communication Unit,16,4878,33.99,8,339,7,52,Unavailable
+AST1115,Communication Unit,2,4006,23.89,9,259,5,46,Ready
+AST1116,Power System,11,3737,59.79,0,90,5,42,Needs_Maintenance
+AST1117,Power System,10,3053,65.61,9,616,2,43,Needs_Maintenance
+AST1118,Support Equipment,15,6029,34.75,4,698,0,40,Needs_Maintenance
+AST1119,Support Equipment,17,10659,58.95,11,250,2,57,Needs_Maintenance
+AST1120,Transport Vehicle,8,12513,79.95,5,255,1,71,Ready
+AST1121,Transport Vehicle,18,376,78.45,13,588,6,90,Needs_Maintenance
+AST1122,Generator,9,2099,84.91,10,108,1,93,Ready
+AST1123,Support Equipment,8,1327,45.61,6,668,6,60,Needs_Maintenance
+AST1124,Communication Unit,14,6437,42.26,8,594,2,39,Needs_Maintenance
+AST1125,Support Equipment,18,12044,72.46,5,589,3,37,Unavailable
+AST1126,Communication Unit,20,3835,50.18,4,485,1,50,Needs_Maintenance
+AST1127,Power System,20,795,26.13,11,258,2,88,Ready
+AST1128,Support Equipment,12,9601,39.8,6,639,0,79,Ready
+AST1129,Power System,19,4252,49.3,12,282,2,98,Ready
+AST1130,Transport Vehicle,14,8001,40.48,0,88,2,99,Ready
+AST1131,Transport Vehicle,17,7570,43.25,10,204,4,59,Needs_Maintenance
+AST1132,Generator,3,11526,40.56,13,16,1,46,Ready
+AST1133,Support Equipment,7,12406,22.9,4,151,7,49,Needs_Maintenance
+AST1134,Power System,17,7637,64.6,14,254,3,77,Ready
+AST1135,Communication Unit,12,10603,61.81,1,188,3,31,Needs_Maintenance
+AST1136,Transport Vehicle,9,2941,65.74,3,329,4,66,Ready
+AST1137,Transport Vehicle,15,4308,33.46,6,544,6,30,Unavailable
+AST1138,Communication Unit,18,11851,40.7,4,397,5,33,Unavailable
+AST1139,Power System,13,11690,63.37,11,517,6,83,Unavailable
+AST1140,Power System,8,8833,61.97,5,459,3,54,Needs_Maintenance
+AST1141,Support Equipment,14,10986,55.44,1,330,2,32,Needs_Maintenance
+AST1142,Support Equipment,8,12966,44.53,2,169,4,38,Needs_Maintenance
+AST1143,Generator,14,1188,83.91,6,693,0,63,Ready
+AST1144,Transport Vehicle,7,3463,43.78,10,366,1,72,Ready
+AST1145,Support Equipment,12,124,51.89,1,178,1,51,Ready
+AST1146,Power System,11,9864,67.47,11,655,7,99,Unavailable
+AST1147,Communication Unit,11,6244,58.01,5,362,1,31,Ready
+AST1148,Power System,13,11250,44.28,4,639,2,95,Ready
+AST1149,Transport Vehicle,18,5768,50.5,9,40,0,61,Ready
+AST1150,Power System,2,4336,75.61,0,416,4,45,Needs_Maintenance
+AST1151,Generator,15,10059,39.47,11,355,4,30,Needs_Maintenance
+AST1152,Transport Vehicle,20,13035,29.96,10,255,1,77,Ready
+AST1153,Communication Unit,18,8168,41.92,14,143,0,79,Ready
+AST1154,Generator,15,2335,79.47,9,710,0,42,Needs_Maintenance
+AST1155,Transport Vehicle,19,7395,26.23,10,577,0,44,Ready
+AST1156,Communication Unit,12,8492,89.42,3,11,3,82,Ready
+AST1157,Generator,13,11490,57.87,10,620,3,73,Needs_Maintenance
+AST1158,Generator,11,8548,88.94,1,26,1,37,Ready
+AST1159,Transport Vehicle,5,3847,85.73,3,421,0,75,Ready
+AST1160,Support Equipment,1,12934,51.7,0,663,5,98,Needs_Maintenance
+AST1161,Generator,3,10533,33.89,1,221,0,48,Ready
+AST1162,Generator,19,3275,31.54,12,496,4,67,Needs_Maintenance
+AST1163,Communication Unit,7,11898,36.8,7,237,4,40,Needs_Maintenance
+AST1164,Power System,12,11628,69.71,5,237,1,72,Ready
+AST1165,Transport Vehicle,15,4997,39.11,1,219,5,49,Needs_Maintenance
+AST1166,Transport Vehicle,5,5137,43.9,11,487,0,49,Ready
+AST1167,Support Equipment,15,7527,51.41,14,461,6,50,Unavailable
+AST1168,Support Equipment,8,8705,83.93,5,663,5,86,Needs_Maintenance
+AST1169,Transport Vehicle,10,2114,33.26,9,635,7,79,Needs_Maintenance
+AST1170,Support Equipment,16,1481,20.35,8,144,1,55,Ready
+AST1171,Communication Unit,8,1198,24.21,6,189,4,59,Ready
+AST1172,Transport Vehicle,1,3526,83.33,8,255,6,60,Needs_Maintenance
+AST1173,Support Equipment,12,3755,65.33,4,68,4,71,Ready
+AST1174,Transport Vehicle,5,8038,39.11,6,616,3,97,Ready
+AST1175,Power System,3,9201,32.4,10,336,1,90,Ready
+AST1176,Generator,1,287,40.6,15,671,1,90,Ready
+AST1177,Transport Vehicle,4,12336,28.04,14,409,0,99,Ready
+AST1178,Generator,8,12048,85.91,13,300,0,97,Ready
+AST1179,Support Equipment,3,10307,74.89,6,602,3,46,Needs_Maintenance
+AST1180,Generator,10,5509,52.37,11,357,6,48,Needs_Maintenance
+AST1181,Transport Vehicle,2,2192,80.55,15,256,7,80,Needs_Maintenance
+AST1182,Power System,11,11936,37.46,11,353,2,99,Ready
+AST1183,Support Equipment,10,2230,70.2,2,521,5,92,Needs_Maintenance
+AST1184,Transport Vehicle,14,5342,79.93,6,524,2,59,Needs_Maintenance
+AST1185,Support Equipment,7,8649,44.97,0,694,2,54,Needs_Maintenance
+AST1186,Communication Unit,2,5747,73.02,8,284,1,100,Ready
+AST1187,Generator,9,5285,40.66,9,312,5,55,Needs_Maintenance
+AST1188,Communication Unit,16,5876,40.92,12,99,1,85,Ready
+AST1189,Transport Vehicle,13,10714,27.49,5,197,7,51,Needs_Maintenance
+AST1190,Power System,9,12549,50.8,15,482,5,48,Unavailable
+AST1191,Support Equipment,20,8013,71.08,4,226,4,60,Needs_Maintenance
+AST1192,Generator,4,7647,85.82,6,615,1,55,Ready
+AST1193,Support Equipment,10,7923,62.27,4,618,1,71,Ready
+AST1194,Transport Vehicle,12,7455,80.42,9,365,1,70,Ready
+AST1195,Support Equipment,17,6565,77.57,4,368,6,52,Unavailable
+AST1196,Generator,14,12837,32.13,15,570,3,76,Needs_Maintenance
+AST1197,Transport Vehicle,14,1597,54.01,10,590,1,42,Needs_Maintenance
+AST1198,Support Equipment,2,13424,28.18,9,75,7,95,Ready
+AST1199,Power System,20,14619,67.75,10,42,0,95,Ready
+AST1200,Transport Vehicle,11,10450,86.49,6,422,0,45,Needs_Maintenance

@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Defence Asset AI</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="brand">
+            <div class="brand-icon">
+    <svg viewBox="0 0 64 64" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 5 L53 13 V29
+                 C53 43 44 53 32 59
+                 C20 53 11 43 11 29 V13 Z"
+              stroke="#67e8f9" stroke-width="3"
+              stroke-linejoin="round"/>
+        <circle cx="32" cy="29" r="12"
+                stroke="#38bdf8" stroke-width="2"/>
+        <path d="M32 17 V29 L42 23"
+              stroke="#67e8f9" stroke-width="2.5"
+              stroke-linecap="round"/>
+        <circle cx="32" cy="29" r="3" fill="#67e8f9"/>
+    </svg>
+</div>
+            <h2>DEFENCE AI</h2>
+            <p>ASSET INTELLIGENCE PLATFORM</p>
+        </div>
+
+        <div class="login-card">
+            <h1>Welcome Back</h1>
+            <p>Sign in to access your dashboard</p>
+
+            <form id="login-form">
+                <label>Username</label>
+                <input id="username" type="text"
+                       placeholder="Enter username" required>
+
+                <label>Password</label>
+                <div class="password-box">
+                    <input id="password" type="password"
+                           placeholder="Enter password" required>
+                    <button type="button" id="toggle-password">Show</button>
+                </div>
+
+                <p id="login-error"></p>
+                <button class="login-button" type="submit">
+                    Sign In →
+                </button>
+            </form>
+            <p class="signup-link">
+                New to Defence AI?
+                <a href="signup.html">Create an Account</a>
+            </p>
+
+            <div class="login-footer">
+                Educational Prototype · Secure Access Demo
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

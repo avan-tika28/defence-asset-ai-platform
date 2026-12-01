@@ -1,0 +1,37 @@
+{
+    "equipment": {
+        "asset_id": "Unique synthetic equipment identifier",
+        "equipment_type": "Category of equipment",
+        "age_years": "Age in years",
+        "operating_hours": "Cumulative operating hours",
+        "temperature_c": "Synthetic operating temperature in Celsius",
+        "maintenance_count": "Number of maintenance activities",
+        "days_since_maintenance": "Days since last maintenance",
+        "failure_count": "Recorded synthetic failure count",
+        "inspection_score": "Inspection score from 30 to 100",
+        "readiness_status": "Synthetic target: Ready, Needs_Maintenance or Unavailable"
+    },
+    "maintenance": {
+        "maintenance_id": "Unique maintenance record identifier",
+        "asset_id": "Equipment identifier linking to equipment.csv",
+        "maintenance_type": "Routine, Preventive or Corrective",
+        "maintenance_date": "Synthetic maintenance date",
+        "cost_units": "Synthetic maintenance cost",
+        "duration_hours": "Maintenance duration in hours"
+    },
+    "inventory": {
+        "part_id": "Unique spare part record identifier",
+        "asset_id": "Equipment identifier linking to equipment.csv",
+        "part_category": "Spare part category",
+        "quantity_available": "Available quantity",
+        "reorder_level": "Minimum stock threshold",
+        "unit_cost": "Synthetic cost per item"
+    },
+    "incidents": {
+        "incident_id": "Unique incident identifier",
+        "asset_id": "Equipment identifier linking to equipment.csv",
+        "incident_category": "Synthetic incident category",
+        "severity": "Low, Medium or High",
+        "resolved": "Whether the incident is resolved"
+    }
+}

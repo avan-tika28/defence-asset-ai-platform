@@ -1,0 +1,9 @@
+                   precision    recall  f1-score   support
+
+Needs_Maintenance       0.98      0.98      0.98        93
+            Ready       0.98      1.00      0.99       115
+      Unavailable       1.00      0.94      0.97        32
+
+         accuracy                           0.98       240
+        macro avg       0.99      0.97      0.98       240
+     weighted avg       0.98      0.98      0.98       240

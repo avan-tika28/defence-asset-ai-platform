@@ -1,0 +1,22 @@
+[
+    {
+        "report": "The vehicle engine is overheating and needs urgent repair.",
+        "predicted_category": "Critical maintenance issue",
+        "confidence": 0.9668
+    },
+    {
+        "report": "The radar system is working normally after inspection.",
+        "predicted_category": "Equipment working normally",
+        "confidence": 0.9834
+    },
+    {
+        "report": "The communication unit has a battery failure.",
+        "predicted_category": "Battery or electrical failure",
+        "confidence": 0.9498
+    },
+    {
+        "report": "Routine maintenance completed successfully.",
+        "predicted_category": "Routine maintenance",
+        "confidence": 0.519
+    }
+]
